@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "image-resizer",
+  "name": "Image Resizer",
+  "shortDescription": "Resize images to exact dimensions and visually crop them in your browser.",
+  "description": "Set exact pixel dimensions, keep proportions, or visually select a crop area before resizing. Preview the result before downloading; all processing stays in this browser tab.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "⤢",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/image-resizer/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "resize",
+    "resizer",
+    "dimensions",
+    "width",
+    "height",
+    "pixels",
+    "scale",
+    "photo"
+  ],
+  "badges": [],
+  "features": [
+    "Set exact output width and height in pixels",
+    "Keep the original aspect ratio locked or resize freely",
+    "Visually crop an area by dragging over the image",
+    "Use quick presets for common screen and square image sizes",
+    "Export as PNG, JPG or WebP",
+    "Preserve transparency in PNG and WebP output",
+    "Preview original and resized images side by side",
+    "Download the resized image without uploading it",
+    "Clear the crop selection to return to the full image"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "output": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image Resizer | Free Image Tool | MicroKit",
+    "description": "Resize images to exact dimensions and visually crop them in your browser Free image utility with simple controls and quick results.",
+    "canonical": "https://microkit.site/tools/image-resizer/",
+    "keywords": "image resizer, image, resize, resizer, dimensions, width, height, pixels, scale, photo"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Choose a JPG, PNG or WebP image.",
+      "Optionally open Crop image and drag over the part you want to keep.",
+      "Enter the output width and height, or choose a quick size.",
+      "Keep the aspect ratio locked for proportional resizing, or unlock it for custom dimensions.",
+      "Choose PNG, WebP or JPG, then resize, preview and download."
+    ]
+  },
+  "relatedTools": [
+    "image-compressor"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

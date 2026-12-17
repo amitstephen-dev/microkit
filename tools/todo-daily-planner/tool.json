@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "todo-daily-planner",
+  "name": "To-Do List & Daily Planner",
+  "shortDescription": "Plan your day, organize tasks, track progress and keep a local task list.",
+  "description": "A simple daily planner with due dates, priorities, categories, search, task filters, progress tracking and JSON import/export. Tasks stay in the browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "everyday",
+    "name": "Everyday",
+    "icon": "✦",
+    "order": 6
+  },
+  "icon": "✓",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/todo-daily-planner/",
+  "entry": "index.html",
+  "tags": [
+    "todo",
+    "daily planner",
+    "tasks",
+    "productivity",
+    "everyday"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Add, edit and delete tasks",
+    "Today, upcoming and completed filters",
+    "Due dates and priority levels",
+    "Task categories and search",
+    "Daily completion progress",
+    "Import and export tasks as JSON",
+    "Browser-local task storage"
+  ],
+  "supportedFormats": {
+    "input": [
+      "Task text",
+      "JSON task backup"
+    ],
+    "output": [
+      "JSON task backup"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "externalApi": false,
+    "offlineCapable": true
+  },
+  "privacy": {
+    "taskProcessing": "In-browser only",
+    "serverUpload": false,
+    "storage": "Browser localStorage when available; session-only fallback if blocked"
+  },
+  "seo": {
+    "title": "To-Do List & Daily Planner | Free Everyday Tool | MicroKit",
+    "description": "Plan your day, organize tasks, track progress and keep a local task list Free everyday utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/todo-daily-planner/",
+    "keywords": "to-do list & daily planner, everyday, todo, daily planner, tasks, productivity"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Add a task and choose optional date, priority and category.",
+      "Filter and search your tasks.",
+      "Export a JSON backup when needed."
+    ]
+  },
+  "relatedTools": [
+    "age-calculator",
+    "date-difference-calculator"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

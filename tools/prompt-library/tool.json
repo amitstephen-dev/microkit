@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "prompt-library",
+  "name": "Prompt Library & Command Search",
+  "shortDescription": "Search structured prompts and command shortcuts for research, analysis, planning, writing and coding.",
+  "description": "Explore a searchable library of structured prompts and command shortcuts for deep research, market analysis, strategy, business planning, content, SEO, coding, learning and productivity. Build a reusable custom prompt and copy it to your preferred assistant.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "everyday",
+    "name": "Everyday",
+    "icon": "✦",
+    "order": 6
+  },
+  "icon": "✧",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/prompt-library/",
+  "entry": "index.html",
+  "tags": [
+    "prompt templates",
+    "prompt search",
+    "slash commands",
+    "deep research",
+    "research prompts",
+    "workflow templates",
+    "productivity"
+  ],
+  "badges": [
+    "Searchable library",
+    "No account"
+  ],
+  "features": [
+    "Search prompts by topic, goal or slash command",
+    "Curated prompts for research, business, marketing, coding and learning",
+    "Reusable prompt builder with context and output controls",
+    "One-click copy and editable prompt text",
+    "No API key required; prompts are copied to your chosen assistant"
+  ],
+  "supportedFormats": {
+    "input": [
+      "Text"
+    ],
+    "output": [
+      "Text"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Prompt Library & Command Search | Free Research and Work Templates | MicroKit",
+    "description": "Search structured prompts and command shortcuts for research, business strategy, market analysis, SEO, coding, writing and productivity. Free prompt builder.",
+    "canonical": "https://microkit.site/tools/prompt-library/"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Search by topic, goal or slash command such as /deep-research.",
+      "Choose a prompt and review its instructions.",
+      "Replace the bracketed placeholders with your own context.",
+      "Copy the prompt and paste it into your preferred assistant.",
+      "Verify facts, citations and important outputs independently."
+    ]
+  },
+  "relatedTools": [
+    "word-counter",
+    "case-converter",
+    "markdown-editor"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

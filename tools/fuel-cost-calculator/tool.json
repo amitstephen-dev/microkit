@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "fuel-cost-calculator",
+  "name": "Fuel Cost Calculator",
+  "shortDescription": "Estimate trip fuel use and total fuel cost",
+  "description": "Estimate trip fuel use and total fuel cost. Calculations are performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "calculators",
+    "name": "Calculators",
+    "icon": "∑",
+    "order": 4
+  },
+  "icon": "⛽",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/fuel-cost-calculator/",
+  "entry": "index.html",
+  "tags": [
+    "calculator",
+    "math",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Estimate trip fuel use and total fuel cost",
+    "Instant recalculation",
+    "Responsive layout",
+    "Local processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "numeric values"
+    ],
+    "output": [
+      "calculation results"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Fuel Cost Calculator | Free Calculators Tool | MicroKit",
+    "description": "Estimate trip fuel use and total fuel cost Free calculators utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/fuel-cost-calculator/",
+    "keywords": "fuel cost calculator, calculators, calculator, math, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter values.",
+      "Calculate.",
+      "Review the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

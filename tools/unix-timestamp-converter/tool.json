@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "unix-timestamp-converter",
+  "name": "Unix Timestamp Converter",
+  "shortDescription": "Convert Unix seconds or milliseconds to readable dates and back",
+  "description": "Convert Unix seconds or milliseconds to readable dates and back. Runs locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "developer",
+    "name": "Developer",
+    "icon": "</>",
+    "order": 5
+  },
+  "icon": "⏱",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/unix-timestamp-converter/",
+  "entry": "index.html",
+  "tags": [
+    "developer",
+    "code",
+    "web utility"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Convert Unix seconds or milliseconds to readable dates and back",
+    "Copyable output",
+    "Responsive interface",
+    "Local browser processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Unix Timestamp Converter | Free Developer Tool | MicroKit",
+    "description": "Convert Unix seconds or milliseconds to readable dates and back Free developer utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/unix-timestamp-converter/",
+    "keywords": "unix timestamp converter, developer, code, web utility"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter input.",
+      "Run the tool.",
+      "Copy the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

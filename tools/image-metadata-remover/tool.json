@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "image-metadata-remover",
+  "name": "Image Metadata Remover",
+  "shortDescription": "Export a clean image copy",
+  "description": "Export a clean image copy. All image processing is performed locally in your browser.",
+  "version": "1.2.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "⌁",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/image-metadata-remover/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "photo",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Export a clean image copy",
+    "Live preview",
+    "Local export",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "output": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image Metadata Remover | Free Image Tool | MicroKit",
+    "description": "Export a clean image copy Free image utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/image-metadata-remover/",
+    "keywords": "image metadata remover, image, photo, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Select image file(s).",
+      "Adjust the tool settings.",
+      "Apply changes and download the result."
+    ]
+  },
+  "relatedTools": [
+    "image-resizer",
+    "image-format-converter",
+    "image-watermark"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

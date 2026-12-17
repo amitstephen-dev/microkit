@@ -1,0 +1,53 @@
+{
+  "categories": [
+    {
+      "id": "image",
+      "name": "Image",
+      "description": "Resize, compress and prepare images.",
+      "icon": "\u25a7",
+      "order": 1
+    },
+    {
+      "id": "pdf",
+      "name": "PDF",
+      "description": "Work with PDF documents.",
+      "icon": "\u25a4",
+      "order": 2
+    },
+    {
+      "id": "text",
+      "name": "Text",
+      "description": "Format and transform text.",
+      "icon": "T",
+      "order": 3
+    },
+    {
+      "id": "calculators",
+      "name": "Calculators",
+      "description": "Quick everyday calculations.",
+      "icon": "+",
+      "order": 4
+    },
+    {
+      "id": "developer",
+      "name": "Developer",
+      "description": "Helpful tools for developers.",
+      "icon": "{}",
+      "order": 5
+    },
+    {
+      "id": "everyday",
+      "name": "Everyday",
+      "description": "Useful everyday utilities.",
+      "icon": "\u2726",
+      "order": 6
+    },
+    {
+      "id": "documents",
+      "name": "Documents",
+      "description": "Create and manage documents.",
+      "icon": "\u25a7",
+      "order": 7
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "duplicate-line-remover",
+  "name": "Duplicate Line Remover",
+  "shortDescription": "Remove repeated lines while preserving the original order",
+  "description": "Remove repeated lines while preserving the original order. All processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "text",
+    "name": "Text",
+    "icon": "T",
+    "order": 3
+  },
+  "icon": "≡",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/duplicate-line-remover/",
+  "entry": "index.html",
+  "tags": [
+    "text",
+    "writing",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Remove repeated lines while preserving the original order",
+    "Copyable output",
+    "Local processing",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text/plain"
+    ],
+    "output": [
+      "text/plain"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Duplicate Line Remover | Free Text Tool | MicroKit",
+    "description": "Remove repeated lines while preserving the original order Free text utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/duplicate-line-remover/",
+    "keywords": "duplicate line remover, text, writing, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter or paste text.",
+      "Adjust settings if available.",
+      "Process and copy the result."
+    ]
+  },
+  "relatedTools": [
+    "duplicate-line-remover"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

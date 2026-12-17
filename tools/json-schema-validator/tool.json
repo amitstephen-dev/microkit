@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "json-schema-validator",
+  "name": "JSON Schema Validator",
+  "shortDescription": "Check JSON data against common JSON Schema constraints",
+  "description": "Check JSON data against common JSON Schema constraints. Runs locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "developer",
+    "name": "Developer",
+    "icon": "</>",
+    "order": 5
+  },
+  "icon": "✓{}",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/json-schema-validator/",
+  "entry": "index.html",
+  "tags": [
+    "developer",
+    "code",
+    "web utility"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Check JSON data against common JSON Schema constraints",
+    "Copyable output",
+    "Responsive interface",
+    "Local browser processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "JSON Schema Validator | Free Developer Tool | MicroKit",
+    "description": "Check JSON data against common JSON Schema constraints Free developer utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/json-schema-validator/",
+    "keywords": "json schema validator, developer, code, web utility"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter input.",
+      "Run the tool.",
+      "Copy the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

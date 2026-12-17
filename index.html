@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#26345e">
+  <meta name="description" content="Free browser-based tools for images, PDFs, text, calculations, documents and everyday work. No account required.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://microkit.site/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MicroKit">
+  <meta property="og:title" content="MicroKit — Free everyday tools">
+  <meta property="og:description" content="Useful browser-based tools for everyday work. Explore image, PDF, text, developer, calculator and document utilities.">
+  <meta property="og:url" content="https://microkit.site/">
+  <meta property="og:image" content="https://microkit.site/assets/microkit-og.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/assets/microkit-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/microkit-icon.svg">
+  <link rel="stylesheet" href="core/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <a class="brand" href="#/" aria-label="MicroKit home">
+        <span class="brand-mark">m</span><span>microkit<span class="brand-period">.</span></span>
+      </a>
+      <div class="top-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        <input id="global-search" type="search" placeholder="Search tools..." autocomplete="off" aria-label="Search tools">
+        <kbd>/</kbd>
+      </div>
+      <div class="header-actions">
+        <div class="privacy-chip"><span></span> Files stay on your device</div>
+        <button class="button button-light install-app-button" id="install-app" type="button" hidden>Install app</button>
+        <a class="header-settings" href="#/settings" aria-label="Settings and preferences" title="Settings">⚙</a>
+      </div>
+    </header>
+
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+    <div class="app-layout">
+      <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+        <div class="side-label">WORKSPACE</div>
+        <a class="side-link active" href="#/"><span class="side-icon">⌂</span> All tools</a>
+        <div class="side-label category-label">CATEGORIES</div>
+        <nav id="category-nav" class="category-nav" aria-label="Tool categories"></nav>
+        <div class="sidebar-bottom">
+          <div class="privacy-card">
+            <div class="privacy-symbol">◈</div>
+            <strong>Private by design</strong>
+            <p>Tools process your files in this browser. MicroKit does not receive them.</p>
+          </div>
+          <div class="version-label">MICROKIT · HOST V2.1</div>
+        </div>
+      </aside>
+
+      <main id="main" class="main-content" tabindex="-1">
+        <section id="home-view" class="view">
+          <div class="welcome-row">
+            <div>
+              <div class="eyebrow">A CALMER WAY TO GET THINGS DONE</div>
+              <h1>Useful tools. <span>Less hassle.</span></h1>
+              <p class="hero-copy">Straightforward utilities for everyday work — designed to run right in your browser.</p>
+              <div class="hero-proof"><span>✓ No account required</span><span>✓ Local-first file tools</span><span>✓ Clear, simple controls</span></div>
+            </div>
+            <div class="hero-art" aria-hidden="true"><div class="art-square art-one">✂</div><div class="art-square art-two">▧</div><div class="art-square art-three">⌘</div><div class="art-orbit"></div></div>
+          </div>
+
+          <div class="mobile-search">
+            <span>⌕</span><input id="mobile-search" type="search" placeholder="What do you need to do?">
+          </div>
+
+          <div class="section-heading">
+            <div><h2>Explore tools</h2><p id="result-count">Tools to make daily work easier</p></div>
+            <span class="subtle-label">PICK A TOOL TO GET STARTED</span>
+          </div>
+          <div id="featured-wrap" class="featured-wrap"></div>
+          <div id="tool-grid" class="tool-grid"></div>
+          <div id="empty-state" class="empty-state hidden">
+            <div class="empty-icon">⌕</div><h3>No tools found</h3><p>Try another search or category.</p>
+            <button class="button button-light" id="clear-search">Clear search</button>
+          </div>
+
+          <section class="trust-strip">
+            <div class="trust-title"><span class="trust-shield">✓</span><div><strong>Privacy you can understand</strong><p>File tools marked “Runs in your browser” process selected files on your device.</p></div></div>
+            <div class="trust-points"><span><b>01</b> Choose a tool</span><span><b>02</b> Work locally</span><span><b>03</b> Save your result</span></div>
+          </section>
+          <footer class="footer"><span>© 2026 MicroKit · <a href="#/legal/privacy">Privacy</a> · <a href="#/legal/terms">Terms</a> · <a href="#/legal/cookies">Storage</a> · <a href="#/legal/disclaimer">Disclaimer</a> · <a href="#/legal/opensource">Open source</a> · <a href="#/legal/contact">Contact</a></span><span><a href="#/settings">Settings &amp; preferences</a> · Useful by design. Private where it matters.</span></footer>
+        </section>
+
+        <section id="detail-view" class="view hidden"></section>
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="core/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("/service-worker.js").catch(err => console.warn("MicroKit offline support unavailable:", err)));
+    }
+  </script>
+</body>
+</html>

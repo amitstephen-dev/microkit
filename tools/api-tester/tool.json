@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "api-tester",
+  "name": "API Tester",
+  "shortDescription": "A Postman-style browser API client for building HTTP requests and inspecting responses.",
+  "description": "Build GET, POST, PUT, PATCH, DELETE, HEAD and OPTIONS requests; configure parameters, headers, authorization and bodies; inspect responses; and keep request history locally. Requests go directly from the browser to the destination and are subject to CORS.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "developer",
+    "name": "Developer",
+    "icon": "</>",
+    "order": 5
+  },
+  "icon": "API",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/api-tester/",
+  "entry": "index.html",
+  "tags": [
+    "api",
+    "http",
+    "rest",
+    "postman alternative",
+    "developer"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "HTTP request builder",
+    "Query parameters and headers",
+    "Bearer, Basic and API-key authorization",
+    "JSON, raw text and URL-encoded bodies",
+    "Response status, time, size and headers",
+    "Pretty and raw response views",
+    "Copy as cURL",
+    "Local request history"
+  ],
+  "supportedFormats": {
+    "input": [
+      "HTTP requests",
+      "JSON",
+      "text",
+      "URL-encoded form"
+    ],
+    "output": [
+      "HTTP response",
+      "cURL command"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": false,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "privacy": {
+    "requestRouting": "Direct browser fetch to the destination URL",
+    "proxy": false,
+    "historyStorage": "Browser localStorage",
+    "credentialsSaved": false
+  },
+  "seo": {
+    "title": "API Tester | Free Developer Tool | MicroKit",
+    "description": "A Postman-style browser API client for building HTTP requests and inspecting responses Free developer utility with simple controls and quick results.",
+    "canonical": "https://microkit.site/tools/api-tester/",
+    "keywords": "api tester, developer, api, http, rest, postman alternative"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter URL and method.",
+      "Configure parameters, headers, authorization and body.",
+      "Send the request and inspect the response."
+    ]
+  },
+  "relatedTools": [
+    "json-formatter-validator",
+    "base64-encoder-decoder",
+    "url-parser"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

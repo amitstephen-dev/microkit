@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "passport-photo-resizer",
+  "name": "Passport Photo Resizer",
+  "shortDescription": "Resize and crop a photo for passport, visa and ID applications with common size presets.",
+  "description": "Prepare a passport-style photo using common passport, visa and ID photo dimensions. Choose a preset or enter custom dimensions, adjust the crop, and export a JPEG locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image",
+    "icon": "▧",
+    "order": 1
+  },
+  "icon": "▣",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/passport-photo-resizer/",
+  "entry": "index.html",
+  "tags": [
+    "passport photo",
+    "visa photo",
+    "ID photo",
+    "photo resize",
+    "35x45 mm",
+    "2x2 inch"
+  ],
+  "badges": [
+    "Client-side",
+    "No upload"
+  ],
+  "features": [
+    "Common 35 × 45 mm and 2 × 2 inch presets",
+    "Custom print dimensions and DPI",
+    "Crop positioning and zoom controls",
+    "JPEG export with adjustable quality",
+    "Image processing stays in your browser"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "output": [
+      "image/jpeg"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 20
+  },
+  "seo": {
+    "title": "Passport Photo Resizer | Free Passport & Visa Photo Tool | MicroKit",
+    "description": "Resize and crop passport, visa and ID photos to common print sizes. Use 35×45 mm, 2×2 inch or custom dimensions. Free, private browser tool.",
+    "canonical": "https://microkit.site/tools/passport-photo-resizer/"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Choose a passport or ID photo preset, or enter a custom print size.",
+      "Upload a clear front-facing photo.",
+      "Adjust the crop and zoom so your face is positioned correctly.",
+      "Choose output quality and download the JPEG.",
+      "Check the destination authority's current photo rules before submitting."
+    ]
+  },
+  "relatedTools": [
+    "image-resizer",
+    "image-compressor",
+    "image-cropper"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

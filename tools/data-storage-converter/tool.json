@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "data-storage-converter",
+  "name": "Data Storage Converter",
+  "shortDescription": "Convert decimal and binary data storage units",
+  "description": "Convert decimal and binary data storage units. Calculations are performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "calculators",
+    "name": "Calculators",
+    "icon": "∑",
+    "order": 4
+  },
+  "icon": "GB",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/data-storage-converter/",
+  "entry": "index.html",
+  "tags": [
+    "calculator",
+    "math",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Convert decimal and binary data storage units",
+    "Instant recalculation",
+    "Responsive layout",
+    "Local processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "numeric values"
+    ],
+    "output": [
+      "calculation results"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Data Storage Converter | Free Calculators Tool | MicroKit",
+    "description": "Convert decimal and binary data storage units Free calculators utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/data-storage-converter/",
+    "keywords": "data storage converter, calculators, calculator, math, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter values.",
+      "Calculate.",
+      "Review the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

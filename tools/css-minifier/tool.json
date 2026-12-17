@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "css-minifier",
+  "name": "CSS Minifier",
+  "shortDescription": "Compress CSS by removing comments and redundant whitespace",
+  "description": "Compress CSS by removing comments and redundant whitespace. Runs locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "developer",
+    "name": "Developer",
+    "icon": "</>",
+    "order": 5
+  },
+  "icon": "CSS−",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/css-minifier/",
+  "entry": "index.html",
+  "tags": [
+    "developer",
+    "code",
+    "web utility"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Compress CSS by removing comments and redundant whitespace",
+    "Copyable output",
+    "Responsive interface",
+    "Local browser processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "CSS Minifier | Free Developer Tool | MicroKit",
+    "description": "Compress CSS by removing comments and redundant whitespace Free developer utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/css-minifier/",
+    "keywords": "css minifier, developer, code, web utility"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter input.",
+      "Run the tool.",
+      "Copy the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

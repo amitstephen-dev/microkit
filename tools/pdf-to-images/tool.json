@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "pdf-to-images",
+  "name": "PDF to JPG / PNG",
+  "shortDescription": "Render PDF pages as downloadable images",
+  "description": "Render PDF pages as downloadable images. All supported processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "pdf",
+    "name": "PDF"
+  },
+  "icon": "▤",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/pdf-to-images/",
+  "entry": "index.html",
+  "tags": [
+    "pdf",
+    "document",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Render PDF pages as downloadable images",
+    "Page preview where supported",
+    "Local export",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "application/pdf"
+    ],
+    "output": [
+      "image/jpeg",
+      "image/png"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 50
+  },
+  "seo": {
+    "title": "PDF to JPG / PNG | Free PDF Tool | MicroKit",
+    "description": "Render PDF pages as downloadable images Free pdf utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/pdf-to-images/",
+    "keywords": "pdf to jpg / png, pdf, document, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Select your files.",
+      "Adjust settings.",
+      "Process and download the result."
+    ]
+  },
+  "relatedTools": [
+    "pdf-merger",
+    "pdf-splitter",
+    "pdf-page-organizer"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

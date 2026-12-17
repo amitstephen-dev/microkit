@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "csv-to-json",
+  "name": "CSV to JSON",
+  "shortDescription": "Convert CSV rows into an array of JSON objects",
+  "description": "Convert CSV rows into an array of JSON objects. All processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "text",
+    "name": "Text",
+    "icon": "T",
+    "order": 3
+  },
+  "icon": "CSV",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/csv-to-json/",
+  "entry": "index.html",
+  "tags": [
+    "text",
+    "writing",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Convert CSV rows into an array of JSON objects",
+    "Copyable output",
+    "Local processing",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text/plain"
+    ],
+    "output": [
+      "text/plain"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "CSV to JSON | Free Text Tool | MicroKit",
+    "description": "Convert CSV rows into an array of JSON objects Free text utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/csv-to-json/",
+    "keywords": "csv to json, text, writing, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter or paste text.",
+      "Adjust settings if available.",
+      "Process and copy the result."
+    ]
+  },
+  "relatedTools": [
+    "csv-to-json"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

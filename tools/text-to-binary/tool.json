@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "text-to-binary",
+  "name": "Text to Binary",
+  "shortDescription": "Convert text to binary bytes and decode binary back to text",
+  "description": "Convert text to binary bytes and decode binary back to text. All processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "text",
+    "name": "Text",
+    "icon": "T",
+    "order": 3
+  },
+  "icon": "010",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/text-to-binary/",
+  "entry": "index.html",
+  "tags": [
+    "text",
+    "writing",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Convert text to binary bytes and decode binary back to text",
+    "Copyable output",
+    "Local processing",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text/plain"
+    ],
+    "output": [
+      "text/plain"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Text to Binary | Free Text Tool | MicroKit",
+    "description": "Convert text to binary bytes and decode binary back to text Free text utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/text-to-binary/",
+    "keywords": "text to binary, text, writing, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter or paste text.",
+      "Adjust settings if available.",
+      "Process and copy the result."
+    ]
+  },
+  "relatedTools": [
+    "text-to-binary"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

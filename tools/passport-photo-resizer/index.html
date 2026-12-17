@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Resize and crop a photo for passport, visa and ID applications with common size presets. Free, private, runs in your browser.">
+<title>Passport Photo Resizer | MicroKit</title>
+<link rel="stylesheet" href="style.css">
+<style>
+*{box-sizing:border-box}.app{max-width:1050px;margin:auto;padding:24px}.intro{display:flex;gap:14px;align-items:center;margin-bottom:22px}.mini-icon{font-size:28px}.workspace{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:var(--panel,#fff);border:1px solid var(--border,#e5e6ec);border-radius:14px;padding:18px;min-width:0}.drop{display:block;border:2px dashed #c9cbe0;border-radius:12px;padding:28px;text-align:center;cursor:pointer}.drop input{display:none}.preview{display:block;max-width:100%;max-height:480px;margin:14px auto;background:#eee;border-radius:8px}.field{display:block;font-size:13px;font-weight:650;margin:13px 0}.field input,.field select{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid #d9dbe3;border-radius:8px;font:inherit}.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.primary-button,.secondary-button{border:0;border-radius:8px;padding:11px 15px;cursor:pointer;font-weight:700}.primary-button{background:#3449b8;color:white}.secondary-button{background:#f0f1f6;color:#303348}.hint{font-size:12px;color:#72778a;line-height:1.6}.notice{padding:12px;border-radius:9px;background:#fff7e8;color:#705a2d;font-size:12px;line-height:1.6;margin-top:14px}.status{font-size:12px;min-height:20px;color:#397d57}.seo-content{margin-top:24px;padding:20px;border:1px solid #e5e6ec;border-radius:12px}.seo-content p,.seo-content li{line-height:1.7;color:#707487;font-size:13px}@media(max-width:760px){.workspace{grid-template-columns:1fr}.app{padding:14px}}
+</style><meta name="description" content="Resize and crop passport, visa and ID photos to common print sizes. Use 35×45 mm, 2×2 inch or custom dimensions. Free, private browser tool."><meta name="robots" content="index,follow"><link rel="canonical" href="https://microkit.site/tools/passport-photo-resizer/"><meta property="og:title" content="Passport Photo Resizer | Free Passport &amp; Visa Photo Tool | MicroKit"><meta property="og:description" content="Resize and crop passport, visa and ID photos to common print sizes. Use 35×45 mm, 2×2 inch or custom dimensions. Free, private browser tool."><meta property="og:url" content="https://microkit.site/tools/passport-photo-resizer/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Passport Photo Resizer","url":"https://microkit.site/tools/passport-photo-resizer/","isAccessibleForFree":true,"description":"Resize and crop passport, visa and ID photos to common print sizes. Use 35\u00d745 mm, 2\u00d72 inch or custom dimensions. Free, private browser tool.","publisher":{"@type":"Organization","name":"MicroKit","url":"https://microkit.site"}}</script><meta property="og:image" content="https://microkit.site/tools/passport-photo-resizer/thumbnail.webp">
+<meta name="twitter:image" content="https://microkit.site/tools/passport-photo-resizer/thumbnail.webp">
+<meta name="twitter:card" content="summary_large_image">
+</head><body><main class="app">
+<header class="intro"><div class="mini-icon">▣</div><div><h1>Passport Photo Resizer</h1><p>Prepare a passport, visa or ID photo using common print sizes.</p></div></header>
+<section class="workspace">
+<div class="panel"><label class="drop"> <strong>Choose a photo or drop it here</strong><br><span class="hint">JPEG, PNG or WebP · Up to 20 MB · Processed in this browser</span><input id="file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<canvas id="preview" class="preview" width="420" height="540" aria-label="Photo crop preview"></canvas>
+<div class="controls"><label class="field">Zoom <input id="zoom" type="range" min="1" max="3" step=".01" value="1"></label><label class="field">Horizontal position <input id="xpos" type="range" min="0" max="100" value="50"></label><label class="field">Vertical position <input id="ypos" type="range" min="0" max="100" value="50"></label><label class="field">JPEG quality <input id="quality" type="range" min="60" max="100" value="92"></label></div>
+<p class="hint">Adjust the crop so the face and shoulders are comfortably framed. This tool does not automatically detect facial landmarks.</p></div>
+<div class="panel"><h2>Photo settings</h2>
+<label class="field">Photo size preset<select id="preset"><option value="35x45">35 × 45 mm (common passport size)</option><option value="2x2">2 × 2 inches (common US-style size)</option><option value="35x35">35 × 35 mm</option><option value="custom">Custom dimensions</option></select></label>
+<div class="controls"><label class="field">Width (mm)<input id="width" type="number" min="10" max="100" value="35"></label><label class="field">Height (mm)<input id="height" type="number" min="10" max="150" value="45"></label></div>
+<label class="field">Print resolution (DPI)<select id="dpi"><option>300</option><option>600</option><option>200</option><option>150</option></select></label>
+<p id="output-size" class="hint">Output: 413 × 531 pixels at 300 DPI</p>
+<div class="actions"><button id="download" class="primary-button" disabled>Download passport photo</button><button id="reset" class="secondary-button">Reset crop</button></div>
+<p id="status" class="status" role="status" aria-live="polite">Choose a photo to begin.</p>
+<div class="notice"><strong>Important:</strong> Passport and visa photo rules vary by authority. Correct dimensions alone do not guarantee acceptance. Check official requirements for background, head size, lighting, expression and file limits.</div>
+</div></section>
+<section class="seo-content"><h2>Resize passport and visa photos online</h2><p>Use common print-size presets or enter a custom size to prepare an ID-style JPEG. Crop and zoom controls help you frame the subject before exporting.</p><h3>How to use</h3><ol><li>Choose a photo size preset or enter custom dimensions.</li><li>Upload a clear photo.</li><li>Adjust zoom and crop position.</li><li>Download the JPEG and check the issuing authority's official photo rules.</li></ol><p>Image processing runs in your browser; the selected photo is not sent to MicroKit's image-processing server.</p></section>
+
+<!-- mk-seo-fix --><style>.mk-extra{max-width:900px;margin:32px auto;padding:0 16px;font:15px/1.6 system-ui,sans-serif;color:inherit}.mk-extra h2{font-size:1.15rem;margin:24px 0 8px}.mk-extra a{color:inherit;text-decoration:underline}.mk-extra ul{padding-left:1.2em}.mk-extra dt{font-weight:600;margin-top:10px}.mk-extra dd{margin:2px 0 0}</style><aside class="mk-extra"><h2>Frequently asked questions</h2><dl><dt>Is Passport Photo Resizer free?</dt><dd>Yes. Passport Photo Resizer is free to use on MicroKit, and no account is needed.</dd><dt>Is my data uploaded when I use Passport Photo Resizer?</dt><dd>No. Passport Photo Resizer runs in your browser, so what you enter or select stays on your device.</dd><dt>Which formats does Passport Photo Resizer support?</dt><dd>Input: JPG, PNG, WebP. Output: JPG.</dd><dt>What is the maximum file size for Passport Photo Resizer?</dt><dd>Files up to 20 MB are supported.</dd><dt>How do I use Passport Photo Resizer?</dt><dd>1. Choose a passport or ID photo preset, or enter a custom print size. 2. Upload a clear front-facing photo. 3. Adjust the crop and zoom so your face is positioned correctly. 4. Choose output quality and download the JPEG. 5. Check the destination authority&#x27;s current photo rules before submitting.</dd><dt>Does Passport Photo Resizer work offline?</dt><dd>It can. Once MicroKit has loaded in your browser, this tool can work without a connection.</dd></dl><h2>Related tools</h2><ul><li><a href="/tools/image-resizer/">Image Resizer</a>: Resize images to exact dimensions and visually crop them in your browser.</li><li><a href="/tools/image-compressor/">Image Compressor</a>: Reduce image file size without uploading it.</li><li><a href="/tools/image-background-remover/">Image Background Remover</a>: Remove a flat-color background</li><li><a href="/tools/image-collage-maker/">Image Collage Maker</a>: Build a photo collage</li><li><a href="/tools/image-color-picker/">Image Color Picker</a>: Sample colors from an image</li><li><a href="/tools/image-filters-effects/">Image Filters &amp; Effects</a>: Tune the look of your photo</li></ul><p>More <a href="/tools/#image">Image tools</a> | <a href="/tools/">All free tools</a></p></aside><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Passport Photo Resizer free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Passport Photo Resizer is free to use on MicroKit, and no account is needed."}}, {"@type": "Question", "name": "Is my data uploaded when I use Passport Photo Resizer?", "acceptedAnswer": {"@type": "Answer", "text": "No. Passport Photo Resizer runs in your browser, so what you enter or select stays on your device."}}, {"@type": "Question", "name": "Which formats does Passport Photo Resizer support?", "acceptedAnswer": {"@type": "Answer", "text": "Input: JPG, PNG, WebP. Output: JPG."}}, {"@type": "Question", "name": "What is the maximum file size for Passport Photo Resizer?", "acceptedAnswer": {"@type": "Answer", "text": "Files up to 20 MB are supported."}}, {"@type": "Question", "name": "How do I use Passport Photo Resizer?", "acceptedAnswer": {"@type": "Answer", "text": "1. Choose a passport or ID photo preset, or enter a custom print size. 2. Upload a clear front-facing photo. 3. Adjust the crop and zoom so your face is positioned correctly. 4. Choose output quality and download the JPEG. 5. Check the destination authority's current photo rules before submitting."}}, {"@type": "Question", "name": "Does Passport Photo Resizer work offline?", "acceptedAnswer": {"@type": "Answer", "text": "It can. Once MicroKit has loaded in your browser, this tool can work without a connection."}}]}</script>
+</main><script>
+(()=>{
+const $=id=>document.getElementById(id), file=$("file"), canvas=$("preview"),ctx=canvas.getContext("2d");
+let img=null, objectUrl=null;
+const presets={"35x45":[35,45],"2x2":[50.8,50.8],"35x35":[35,35]};
+function dimensions(){const w=Math.max(10,Math.min(100,Number($("width").value)||35)),h=Math.max(10,Math.min(150,Number($("height").value)||45)),dpi=Number($("dpi").value)||300;return {w,h,dpi,pw:Math.round(w/25.4*dpi),ph:Math.round(h/25.4*dpi)}}
+function updateSize(){const d=dimensions();$("output-size").textContent=`Output: ${d.pw} × ${d.ph} pixels at ${d.dpi} DPI`;draw()}
+function draw(){
+const d=dimensions(),ratio=d.w/d.h,previewW=420,previewH=Math.round(previewW/ratio);
+canvas.width=previewW;canvas.height=previewH;
+ctx.fillStyle="#fff";ctx.fillRect(0,0,previewW,previewH);
+if(!img){ctx.fillStyle="#888";ctx.font="14px system-ui";ctx.textAlign="center";ctx.fillText("Photo preview",previewW/2,previewH/2);return}
+const cover=Math.max(previewW/img.width,previewH/img.height)*Number($("zoom").value);
+const dw=img.width*cover,dh=img.height*cover;
+const maxX=Math.max(0,dw-previewW),maxY=Math.max(0,dh-previewH);
+const dx=-maxX*Number($("xpos").value)/100,dy=-maxY*Number($("ypos").value)/100;
+ctx.drawImage(img,dx,dy,dw,dh);
+}
+file.addEventListener("change",()=>{
+const f=file.files?.[0];if(!f)return;
+if(!/^image\/(jpeg|png|webp)$/.test(f.type)){ $("status").textContent="Please choose a JPEG, PNG or WebP image.";return}
+if(f.size>20*1024*1024){$("status").textContent="Please choose an image smaller than 20 MB.";return}
+if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=URL.createObjectURL(f);img=new Image();
+img.onload=()=>{$("download").disabled=false;$("status").textContent=`Loaded ${f.name} (${img.width} × ${img.height}). Adjust the crop.`;draw()};
+img.onerror=()=>{$("status").textContent="This image could not be opened.";};img.src=objectUrl;
+});
+$("preset").addEventListener("change",()=>{const p=presets[$("preset").value];if(p){$("width").value=p[0];$("height").value=p[1]}updateSize()});
+["width","height","dpi"].forEach(id=>$(id).addEventListener("input",()=>{$("preset").value="custom";updateSize()}));
+["zoom","xpos","ypos"].forEach(id=>$(id).addEventListener("input",draw));
+$("reset").addEventListener("click",()=>{$("zoom").value=1;$("xpos").value=50;$("ypos").value=50;draw()});
+$("download").addEventListener("click",()=>{
+if(!img)return;const d=dimensions(),out=document.createElement("canvas");out.width=d.pw;out.height=d.ph;const c=out.getContext("2d");
+c.fillStyle="#fff";c.fillRect(0,0,out.width,out.height);
+const scale=Math.max(out.width/img.width,out.height/img.height)*Number($("zoom").value),dw=img.width*scale,dh=img.height*scale;
+const dx=-(Math.max(0,dw-out.width))*Number($("xpos").value)/100,dy=-(Math.max(0,dh-out.height))*Number($("ypos").value)/100;
+c.drawImage(img,dx,dy,dw,dh);
+out.toBlob(blob=>{if(!blob){$("status").textContent="Could not create the JPEG. Try a smaller image.";return}
+const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=`microkit-passport-photo-${d.pw}x${d.ph}.jpg`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);$("status").textContent=`JPEG created: ${d.pw} × ${d.ph} pixels.`},"image/jpeg",Number($("quality").value)/100);
+});
+draw();updateSize();
+})();
+</script></body></html>

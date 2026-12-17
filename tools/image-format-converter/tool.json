@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "image-format-converter",
+  "name": "Image Format Converter",
+  "shortDescription": "Convert PNG, JPG and WebP images in your browser.",
+  "description": "Convert images between PNG, JPG and WebP with format-specific quality controls, transparency guidance and a preview before downloading. Processing happens locally in this browser tab.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "⇄",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/image-format-converter/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "format",
+    "convert",
+    "converter",
+    "png",
+    "jpg",
+    "jpeg",
+    "webp",
+    "image format"
+  ],
+  "badges": [],
+  "features": [
+    "Convert between PNG, JPG and WebP",
+    "Adjust quality for JPG and WebP output",
+    "Keep PNG output lossless",
+    "Explains that JPG uses a white background for transparent areas",
+    "Preview original and converted images side by side",
+    "Compare original and converted file sizes",
+    "Download the converted image without uploading it"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ],
+    "output": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image Format Converter | Free Image Tool | MicroKit",
+    "description": "Convert PNG, JPG and WebP images in your browser Free image utility with simple controls and quick results.",
+    "canonical": "https://microkit.site/tools/image-format-converter/",
+    "keywords": "image format converter, image, format, convert, converter, png, jpg, jpeg, webp, image format"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Choose a PNG, JPG or WebP image.",
+      "Select the format you want to convert to.",
+      "Adjust quality for JPG or WebP. PNG export is lossless.",
+      "Convert, compare the preview and file size, then download."
+    ]
+  },
+  "relatedTools": [
+    "image-compressor",
+    "image-resizer"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "image-watermark",
+  "name": "Image Watermark",
+  "shortDescription": "Add text or a logo watermark to images in your browser.",
+  "description": "Protect and brand images with customizable text or logo watermarks. Adjust placement, opacity, spacing and export format, with a live preview before downloading. Images are processed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "✦",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/image-watermark/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "watermark",
+    "logo",
+    "brand",
+    "copyright",
+    "text watermark",
+    "photo branding"
+  ],
+  "badges": [],
+  "features": [
+    "Add a custom text watermark or upload a logo",
+    "Choose font, size, style and text color",
+    "Place watermark in a corner, center or tiled pattern",
+    "Adjust opacity and edge spacing",
+    "Preview watermark placement before export",
+    "Export as PNG, JPG or WebP",
+    "Process images locally without uploading"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ],
+    "output": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image Watermark | Free Image Tool | MicroKit",
+    "description": "Add text or a logo watermark to images in your browser Free image utility with simple controls and quick results.",
+    "canonical": "https://microkit.site/tools/image-watermark/",
+    "keywords": "image watermark, image, watermark, logo, brand, copyright, text watermark, photo branding"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Choose a PNG, JPG or WebP image.",
+      "Choose a text watermark or upload your logo.",
+      "Adjust its style, position, opacity and spacing.",
+      "Preview the result, choose an export format and download."
+    ]
+  },
+  "relatedTools": [
+    "image-compressor",
+    "image-resizer",
+    "image-format-converter"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

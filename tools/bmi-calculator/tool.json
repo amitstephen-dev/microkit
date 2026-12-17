@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "bmi-calculator",
+  "name": "BMI Calculator",
+  "shortDescription": "Calculate body mass index using metric or imperial measurements",
+  "description": "Calculate body mass index using metric or imperial measurements. Calculations are performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "calculators",
+    "name": "Calculators",
+    "icon": "∑",
+    "order": 4
+  },
+  "icon": "BMI",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/bmi-calculator/",
+  "entry": "index.html",
+  "tags": [
+    "calculator",
+    "math",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Calculate body mass index using metric or imperial measurements",
+    "Instant recalculation",
+    "Responsive layout",
+    "Local processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "numeric values"
+    ],
+    "output": [
+      "calculation results"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "BMI Calculator | Free Calculators Tool | MicroKit",
+    "description": "Calculate body mass index using metric or imperial measurements Free calculators utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/bmi-calculator/",
+    "keywords": "bmi calculator, calculators, calculator, math, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter values.",
+      "Calculate.",
+      "Review the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

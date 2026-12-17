@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="description" content="Reduce image file size without uploading it. Free, private, runs in your browser."><meta name="robots" content="index,follow,max-image-preview:large"><meta name="keywords" content="image compressor, image, compress, photo, jpg, jpeg, png, webp, reduce size"><link rel="canonical" href="https://microkit.site/tools/image-compressor/"><meta property="og:type" content="website"><meta property="og:site_name" content="MicroKit"><meta property="og:title" content="Image Compressor | Free Image Tool | MicroKit"><meta property="og:description" content="Reduce image file size without uploading it. Free, private, runs in your browser."><meta property="og:url" content="https://microkit.site/tools/image-compressor/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Image Compressor","url":"https://microkit.site/tools/image-compressor/","applicationCategory":"ImageApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"Reduce image file size without uploading it. Free, private, runs in your browser.","publisher":{"@type":"Organization","name":"MicroKit","url":"https://microkit.site"}}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image Compressor | Free Image Tool | MicroKit</title>
+  <link rel="stylesheet" href="style.css">
+<meta property="og:image" content="https://microkit.site/tools/image-compressor/thumbnail.webp">
+<meta name="twitter:image" content="https://microkit.site/tools/image-compressor/thumbnail.webp">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <main class="compressor">
+    <div class="intro">
+      <div class="mini-icon">⇲</div>
+      <div><h1>Compress your image</h1><p>Choose an image, set quality and download a smaller copy.</p></div>
+    </div>
+
+    <label class="dropzone" id="dropzone">
+      <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp">
+      <span class="upload-symbol">↑</span>
+      <strong>Drop an image here or <em>browse files</em></strong>
+      <small>JPG, PNG or WebP · Up to 25 MB · Your file stays in this browser</small>
+    </label>
+
+    <section id="editor" class="editor hidden">
+      <div class="file-row">
+        <div class="file-type">IMG</div>
+        <div class="file-info"><strong id="file-name">image.jpg</strong><span id="file-details">—</span></div>
+        <button id="remove-file" class="remove-button" type="button" aria-label="Remove image">×</button>
+      </div>
+      <div class="preview-wrap"><img id="preview" alt="Selected image preview"></div>
+
+      <div class="settings">
+        <div class="setting-heading"><label for="quality">Image quality</label><strong id="quality-value">75%</strong></div>
+        <input id="quality" type="range" min="10" max="100" value="75" step="5">
+        <div class="range-labels"><span>Smaller file</span><span>Better quality</span></div>
+
+        <div class="format-setting">
+          <label for="format">Output format</label>
+          <select id="format"><option value="image/webp">WebP (keeps transparency)</option><option value="image/jpeg">JPG (white background)</option></select>
+        </div>
+        <button id="compress-button" class="primary-button" type="button">Compress image <span>→</span></button>
+      </div>
+    </section>
+
+    <div id="result" class="result hidden" aria-live="polite">
+      <div class="result-title"><span>✓</span><strong>Compression complete</strong></div>
+      <div class="size-comparison">
+        <div><small>Original</small><strong id="original-size">—</strong></div>
+        <div class="size-arrow">→</div>
+        <div><small>Compressed</small><strong id="compressed-size">—</strong></div>
+        <div class="saving" id="saving">—</div>
+      </div>
+      <p class="result-note" id="result-note"></p>
+      <div class="live-before-after">
+        <div class="compare-panel"><div class="compare-label"><span class="compare-dot before-dot"></span>Before</div><img id="before-preview" alt="Original image preview"></div>
+        <div class="compare-panel"><div class="compare-label"><span class="compare-dot after-dot"></span>After</div><img id="after-preview" alt="Compressed image preview"></div>
+      </div>
+      <button id="download-button" class="primary-button" type="button">Download compressed image <span>↓</span></button>
+      <button id="compress-another" class="secondary-button" type="button">Compress another image</button>
+    </div>
+
+    <div id="error" class="error hidden" role="alert"></div>
+    <div class="privacy-note"><span>◈</span> Your image is processed locally. It is never uploaded.</div>
+  <section class="seo-content" aria-labelledby="about-tool"><h2 id="about-tool">About Image Compressor</h2><p>Reduce image file size without uploading it. Free, private, runs in your browser.</p><h3>How to use this tool</h3><ol><li>Choose an image from your device.</li><li>Adjust the compression quality.</li><li>Compress the image and download the smaller file.</li></ol><h3>Key features</h3><ul><li>Compress JPG, PNG and WebP images in your browser</li><li>Choose JPG or WebP output and adjust quality</li><li>Preserve transparency when exporting to WebP</li><li>See image dimensions, original size and output size</li><li>Compare the original and compressed result side by side</li></ul><p class="seo-privacy">This tool is designed to process content locally in your browser.</p><p>Explore more free browser utilities at <a href="https://microkit.site/">MicroKit</a>.</p></section>
+<!-- mk-seo-fix --><style>.mk-extra{max-width:900px;margin:32px auto;padding:0 16px;font:15px/1.6 system-ui,sans-serif;color:inherit}.mk-extra h2{font-size:1.15rem;margin:24px 0 8px}.mk-extra a{color:inherit;text-decoration:underline}.mk-extra ul{padding-left:1.2em}.mk-extra dt{font-weight:600;margin-top:10px}.mk-extra dd{margin:2px 0 0}</style><aside class="mk-extra"><h2>Frequently asked questions</h2><dl><dt>Is Image Compressor free?</dt><dd>Yes. Image Compressor is free to use on MicroKit, and no account is needed.</dd><dt>Is my data uploaded when I use Image Compressor?</dt><dd>No. Image Compressor runs in your browser, so what you enter or select stays on your device.</dd><dt>Which formats does Image Compressor support?</dt><dd>Input: JPG, PNG, WebP. Output: JPG, WebP.</dd><dt>What is the maximum file size for Image Compressor?</dt><dd>Files up to 25 MB are supported.</dd><dt>How do I use Image Compressor?</dt><dd>1. Choose an image from your device. 2. Adjust the compression quality. 3. Compress the image and download the smaller file.</dd><dt>Does Image Compressor work offline?</dt><dd>It can. Once MicroKit has loaded in your browser, this tool can work without a connection.</dd></dl><h2>Related tools</h2><ul><li><a href="/tools/image-resizer/">Image Resizer</a>: Resize images to exact dimensions and visually crop them in your browser.</li><li><a href="/tools/image-background-remover/">Image Background Remover</a>: Remove a flat-color background</li><li><a href="/tools/image-collage-maker/">Image Collage Maker</a>: Build a photo collage</li><li><a href="/tools/image-color-picker/">Image Color Picker</a>: Sample colors from an image</li><li><a href="/tools/image-filters-effects/">Image Filters &amp; Effects</a>: Tune the look of your photo</li><li><a href="/tools/image-format-converter/">Image Format Converter</a>: Convert PNG, JPG and WebP images in your browser.</li></ul><p>More <a href="/tools/#image">Image tools</a> | <a href="/tools/">All free tools</a></p></aside><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Image Compressor free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Image Compressor is free to use on MicroKit, and no account is needed."}}, {"@type": "Question", "name": "Is my data uploaded when I use Image Compressor?", "acceptedAnswer": {"@type": "Answer", "text": "No. Image Compressor runs in your browser, so what you enter or select stays on your device."}}, {"@type": "Question", "name": "Which formats does Image Compressor support?", "acceptedAnswer": {"@type": "Answer", "text": "Input: JPG, PNG, WebP. Output: JPG, WebP."}}, {"@type": "Question", "name": "What is the maximum file size for Image Compressor?", "acceptedAnswer": {"@type": "Answer", "text": "Files up to 25 MB are supported."}}, {"@type": "Question", "name": "How do I use Image Compressor?", "acceptedAnswer": {"@type": "Answer", "text": "1. Choose an image from your device. 2. Adjust the compression quality. 3. Compress the image and download the smaller file."}}, {"@type": "Question", "name": "Does Image Compressor work offline?", "acceptedAnswer": {"@type": "Answer", "text": "It can. Once MicroKit has loaded in your browser, this tool can work without a connection."}}]}</script>
+</main>
+  <script src="script.js"></script>
+</body>
+</html>

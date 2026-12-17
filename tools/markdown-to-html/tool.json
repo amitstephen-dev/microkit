@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "markdown-to-html",
+  "name": "Markdown to HTML",
+  "shortDescription": "Convert common Markdown syntax into HTML in your browser",
+  "description": "Convert common Markdown syntax into HTML in your browser. All processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "text",
+    "name": "Text",
+    "icon": "T",
+    "order": 3
+  },
+  "icon": "M↓",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/markdown-to-html/",
+  "entry": "index.html",
+  "tags": [
+    "text",
+    "writing",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Convert common Markdown syntax into HTML in your browser",
+    "Copyable output",
+    "Local processing",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text/plain"
+    ],
+    "output": [
+      "text/plain"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Markdown to HTML | Free Text Tool | MicroKit",
+    "description": "Convert common Markdown syntax into HTML in your browser Free text utility with simple controls and quick results.",
+    "canonical": "https://microkit.site/tools/markdown-to-html/",
+    "keywords": "markdown to html, text, writing, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter or paste text.",
+      "Adjust settings if available.",
+      "Process and copy the result."
+    ]
+  },
+  "relatedTools": [
+    "markdown-to-html"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

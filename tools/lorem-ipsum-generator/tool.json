@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "lorem-ipsum-generator",
+  "name": "Lorem Ipsum Generator",
+  "shortDescription": "Generate placeholder paragraphs, sentences, or words",
+  "description": "Generate placeholder paragraphs, sentences, or words. All processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "text",
+    "name": "Text",
+    "icon": "T",
+    "order": 3
+  },
+  "icon": "¶",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/lorem-ipsum-generator/",
+  "entry": "index.html",
+  "tags": [
+    "text",
+    "writing",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Generate placeholder paragraphs, sentences, or words",
+    "Copyable output",
+    "Local processing",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text/plain"
+    ],
+    "output": [
+      "text/plain"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Lorem Ipsum Generator | Free Text Tool | MicroKit",
+    "description": "Generate placeholder paragraphs, sentences, or words Free text utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/lorem-ipsum-generator/",
+    "keywords": "lorem ipsum generator, text, writing, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter or paste text.",
+      "Adjust settings if available.",
+      "Process and copy the result."
+    ]
+  },
+  "relatedTools": [
+    "lorem-ipsum-generator"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

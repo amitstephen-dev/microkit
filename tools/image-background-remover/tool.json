@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "image-background-remover",
+  "name": "Image Background Remover",
+  "shortDescription": "Remove a flat-color background",
+  "description": "Remove a flat-color background. All image processing is performed locally in your browser.",
+  "version": "1.2.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "✂",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/image-background-remover/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "photo",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Remove a flat-color background",
+    "Live preview",
+    "Local export",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "output": [
+      "image/png"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image Background Remover | Free Image Tool | MicroKit",
+    "description": "Remove a flat-color background Free image utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/image-background-remover/",
+    "keywords": "image background remover, image, photo, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Select image file(s).",
+      "Adjust the tool settings.",
+      "Apply changes and download the result."
+    ]
+  },
+  "relatedTools": [
+    "image-resizer",
+    "image-format-converter",
+    "image-watermark"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

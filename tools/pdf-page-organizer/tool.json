@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "pdf-page-organizer",
+  "name": "PDF Page Organizer",
+  "shortDescription": "Reorder, remove and duplicate PDF pages",
+  "description": "Reorder, remove and duplicate PDF pages. All supported processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "pdf",
+    "name": "PDF"
+  },
+  "icon": "▤",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/pdf-page-organizer/",
+  "entry": "index.html",
+  "tags": [
+    "pdf",
+    "document",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Reorder, remove and duplicate PDF pages",
+    "Page preview where supported",
+    "Local export",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "application/pdf"
+    ],
+    "output": [
+      "application/pdf"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 50
+  },
+  "seo": {
+    "title": "PDF Page Organizer | Free PDF Tool | MicroKit",
+    "description": "Reorder, remove and duplicate PDF pages Free pdf utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/pdf-page-organizer/",
+    "keywords": "pdf page organizer, pdf, document, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Select your files.",
+      "Adjust settings.",
+      "Process and download the result."
+    ]
+  },
+  "relatedTools": [
+    "pdf-merger",
+    "pdf-splitter",
+    "pdf-page-organizer"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

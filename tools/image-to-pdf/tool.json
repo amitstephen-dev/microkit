@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "image-to-pdf",
+  "name": "Image to PDF",
+  "shortDescription": "Combine photos into a PDF",
+  "description": "Combine photos into a PDF. All image processing is performed locally in your browser.",
+  "version": "1.2.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "▤",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/image-to-pdf/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "photo",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Combine photos into a PDF",
+    "Live preview",
+    "Local export",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "output": [
+      "application/pdf"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image to PDF | Free Image Tool | MicroKit",
+    "description": "Combine photos into a PDF Free image utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/image-to-pdf/",
+    "keywords": "image to pdf, image, photo, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Select image file(s).",
+      "Adjust the tool settings.",
+      "Apply changes and download the result."
+    ]
+  },
+  "relatedTools": [
+    "image-resizer",
+    "image-format-converter",
+    "image-watermark"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

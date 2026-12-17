@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "yaml-to-json",
+  "name": "YAML to JSON",
+  "shortDescription": "Convert a practical YAML subset into formatted JSON",
+  "description": "Convert a practical YAML subset into formatted JSON. Runs locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "developer",
+    "name": "Developer",
+    "icon": "</>",
+    "order": 5
+  },
+  "icon": "Y{}",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/yaml-to-json/",
+  "entry": "index.html",
+  "tags": [
+    "developer",
+    "code",
+    "web utility"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Convert a practical YAML subset into formatted JSON",
+    "Copyable output",
+    "Responsive interface",
+    "Local browser processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "YAML to JSON | Free Developer Tool | MicroKit",
+    "description": "Convert a practical YAML subset into formatted JSON Free developer utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/yaml-to-json/",
+    "keywords": "yaml to json, developer, code, web utility"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter input.",
+      "Run the tool.",
+      "Copy the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

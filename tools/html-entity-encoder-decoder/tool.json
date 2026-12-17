@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "html-entity-encoder-decoder",
+  "name": "HTML Entity Encoder & Decoder",
+  "shortDescription": "Encode special characters into HTML entities and decode them",
+  "description": "Encode special characters into HTML entities and decode them. Runs locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "developer",
+    "name": "Developer",
+    "icon": "</>",
+    "order": 5
+  },
+  "icon": "&lt;",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/html-entity-encoder-decoder/",
+  "entry": "index.html",
+  "tags": [
+    "developer",
+    "code",
+    "web utility"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Encode special characters into HTML entities and decode them",
+    "Copyable output",
+    "Responsive interface",
+    "Local browser processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "HTML Entity Encoder & Decoder | Free Developer Tool | MicroKit",
+    "description": "Encode special characters into HTML entities and decode them Free developer utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/html-entity-encoder-decoder/",
+    "keywords": "html entity encoder & decoder, developer, code, web utility"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter input.",
+      "Run the tool.",
+      "Copy the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

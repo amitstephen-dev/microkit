@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "url-parser",
+  "name": "URL Parser",
+  "shortDescription": "Break a URL into protocol, host, path, query, and hash",
+  "description": "Break a URL into protocol, host, path, query, and hash. Runs locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "developer",
+    "name": "Developer",
+    "icon": "</>",
+    "order": 5
+  },
+  "icon": "URL",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/url-parser/",
+  "entry": "index.html",
+  "tags": [
+    "developer",
+    "code",
+    "web utility"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Break a URL into protocol, host, path, query, and hash",
+    "Copyable output",
+    "Responsive interface",
+    "Local browser processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "URL Parser | Free Developer Tool | MicroKit",
+    "description": "Break a URL into protocol, host, path, query, and hash Free developer utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/url-parser/",
+    "keywords": "url parser, developer, code, web utility"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter input.",
+      "Run the tool.",
+      "Copy the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "text-trimmer",
+  "name": "Text Trimmer",
+  "shortDescription": "Trim characters from the beginning or end of text",
+  "description": "Trim characters from the beginning or end of text. All processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "text",
+    "name": "Text",
+    "icon": "T",
+    "order": 3
+  },
+  "icon": "↤",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/text-trimmer/",
+  "entry": "index.html",
+  "tags": [
+    "text",
+    "writing",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Trim characters from the beginning or end of text",
+    "Copyable output",
+    "Local processing",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text/plain"
+    ],
+    "output": [
+      "text/plain"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Text Trimmer | Free Text Tool | MicroKit",
+    "description": "Trim characters from the beginning or end of text Free text utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/text-trimmer/",
+    "keywords": "text trimmer, text, writing, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter or paste text.",
+      "Adjust settings if available.",
+      "Process and copy the result."
+    ]
+  },
+  "relatedTools": [
+    "text-trimmer"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

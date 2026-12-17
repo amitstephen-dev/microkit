@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "MicroKit \u2014 Everyday tools",
+  "short_name": "MicroKit",
+  "description": "Free browser-based tools for everyday work.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fc",
+  "theme_color": "#26345e",
+  "icons": [
+    {
+      "src": "/assets/microkit-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

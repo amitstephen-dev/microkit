@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "image-compressor",
+  "name": "Image Compressor",
+  "shortDescription": "Reduce image file size without uploading it.",
+  "description": "Reduce image file size with adjustable quality. Compare the result before downloading; your image is processed in this browser tab.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "◩",
+  "thumbnail": "thumbnail.webp",
+  "preview": [
+    "showcase-before.jpg",
+    "showcase-after.webp"
+  ],
+  "route": "/tools/image-compressor/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "compress",
+    "photo",
+    "jpg",
+    "jpeg",
+    "png",
+    "webp",
+    "reduce size"
+  ],
+  "badges": [
+    "popular"
+  ],
+  "features": [
+    "Compress JPG, PNG and WebP images in your browser",
+    "Choose JPG or WebP output and adjust quality",
+    "Preserve transparency when exporting to WebP",
+    "See image dimensions, original size and output size",
+    "Compare the original and compressed result side by side",
+    "Download the processed image without uploading it"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "output": [
+      "image/jpeg",
+      "image/webp"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image Compressor | Free Image Tool | MicroKit",
+    "description": "Reduce image file size without uploading it Free image utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/image-compressor/",
+    "keywords": "image compressor, image, compress, photo, jpg, jpeg, png, webp, reduce size"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Choose an image from your device.",
+      "Adjust the compression quality.",
+      "Compress the image and download the smaller file."
+    ]
+  },
+  "relatedTools": [
+    "image-resizer"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "showcase": {
+    "before": "showcase-before.jpg",
+    "after": "showcase-after.webp",
+    "beforeLabel": "Original sample",
+    "afterLabel": "Compressed WebP sample",
+    "caption": "A real sample export from this tool. Your own before-and-after preview appears after you compress an image."
+  }
+}

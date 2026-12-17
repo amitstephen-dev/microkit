@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "image-collage-maker",
+  "name": "Image Collage Maker",
+  "shortDescription": "Build a photo collage",
+  "description": "Build a photo collage. All image processing is performed locally in your browser.",
+  "version": "1.2.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "🧩",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/image-collage-maker/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "photo",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Build a photo collage",
+    "Live preview",
+    "Local export",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "output": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image Collage Maker | Free Image Tool | MicroKit",
+    "description": "Build a photo collage Free image utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/image-collage-maker/",
+    "keywords": "image collage maker, image, photo, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Select image file(s).",
+      "Adjust the tool settings.",
+      "Apply changes and download the result."
+    ]
+  },
+  "relatedTools": [
+    "image-resizer",
+    "image-format-converter",
+    "image-watermark"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

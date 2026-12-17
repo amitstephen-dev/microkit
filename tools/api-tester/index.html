@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A Postman-style browser API client for building HTTP requests and inspecting responses. Free, private, runs in your browser."><meta name="robots" content="index,follow,max-image-preview:large"><meta name="keywords" content="api tester, developer, api, http, rest, postman alternative"><link rel="canonical" href="https://microkit.site/tools/api-tester/"><meta property="og:type" content="website"><meta property="og:site_name" content="MicroKit"><meta property="og:title" content="API Tester | Free Developer Tool | MicroKit"><meta property="og:description" content="A Postman-style browser API client for building HTTP requests and inspecting responses. Free, private, runs in your browser."><meta property="og:url" content="https://microkit.site/tools/api-tester/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"API Tester","url":"https://microkit.site/tools/api-tester/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"A Postman-style browser API client for building HTTP requests and inspecting responses. Free, private, runs in your browser.","publisher":{"@type":"Organization","name":"MicroKit","url":"https://microkit.site"}}</script><meta name="robots" content="index,follow,max-image-preview:large"><meta name="keywords" content="api tester, developer, api, http, rest, postman alternative"><link rel="canonical" href="https://microkit.site/tools/api-tester/"><meta property="og:type" content="website"><meta property="og:site_name" content="MicroKit"><meta property="og:title" content="API Tester | Free Developer Tool | MicroKit"><meta property="og:description" content="A Postman-style browser API client for building HTTP requests and inspecting responses. Free, private, runs in your browser."><meta property="og:url" content="https://microkit.site/tools/api-tester/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"API Tester","url":"https://microkit.site/tools/api-tester/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"A Postman-style browser API client for building HTTP requests and inspecting responses. Free, private, runs in your browser.","publisher":{"@type":"Organization","name":"MicroKit","url":"https://microkit.site"}}</script>
+<title>API Tester | Free Developer Tool | MicroKit</title><link rel="stylesheet" href="style.css"><meta property="og:image" content="https://microkit.site/tools/api-tester/thumbnail.webp">
+<meta name="twitter:image" content="https://microkit.site/tools/api-tester/thumbnail.webp">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body><main class="app">
+<header class="topbar"><div class="brand"><div class="logo">API</div><div><h1>API Tester</h1><p>Build requests · Inspect responses · Keep history locally</p></div></div><div class="privacy-pill">● Browser-based · No proxy</div></header>
+<section class="request-card panel">
+<div class="request-line">
+<select id="method" aria-label="HTTP method"><option>GET</option><option>POST</option><option>PUT</option><option>PATCH</option><option>DELETE</option><option>HEAD</option><option>OPTIONS</option></select>
+<input id="url" type="url" placeholder="https://api.example.com/v1/resource" aria-label="Request URL">
+<button id="send" class="primary">Send request</button>
+</div>
+<div class="tabs" role="tablist">
+<button class="tab active" data-tab="params">Params <span id="params-count">0</span></button>
+<button class="tab" data-tab="headers">Headers <span id="headers-count">0</span></button>
+<button class="tab" data-tab="auth">Authorization</button>
+<button class="tab" data-tab="body">Body</button>
+</div>
+<div class="tab-panel active" id="tab-params">
+<div class="section-head"><div><b>Query parameters</b><small>Added to the request URL when enabled.</small></div><button class="small-btn" data-add="params">+ Add parameter</button></div>
+<div class="kv-table" id="params-rows"></div>
+</div>
+<div class="tab-panel" id="tab-headers">
+<div class="section-head"><div><b>Request headers</b><small>Custom HTTP headers for this request.</small></div><button class="small-btn" data-add="headers">+ Add header</button></div>
+<div class="kv-table" id="headers-rows"></div>
+</div>
+<div class="tab-panel" id="tab-auth">
+<div class="section-head"><div><b>Authorization</b><small>Credentials are used only for the request you send.</small></div></div>
+<label class="field">Auth type<select id="auth-type"><option value="none">No Auth</option><option value="bearer">Bearer Token</option><option value="basic">Basic Auth</option><option value="apikey">API Key</option></select></label>
+<div id="auth-fields"></div>
+<p class="warning">Avoid sending secrets to untrusted endpoints. Browser extensions, the destination server, and network infrastructure may still observe request data.</p>
+</div>
+<div class="tab-panel" id="tab-body">
+<div class="section-head"><div><b>Request body</b><small>Used with methods such as POST, PUT, and PATCH.</small></div></div>
+<label class="field">Body type<select id="body-type"><option value="none">No body</option><option value="json">JSON</option><option value="text">Raw text</option><option value="form">URL-encoded form</option></select></label>
+<textarea id="body" rows="8" spellcheck="false" placeholder='{"name":"MicroKit"}'></textarea>
+</div>
+<div class="request-actions"><button id="curl" class="secondary">Copy as cURL</button><button id="save" class="secondary">Save request</button><button id="clear" class="ghost">Clear request</button><span id="request-status" role="status">Ready to send.</span></div>
+</section>
+<section class="response-layout">
+<div class="panel response-card">
+<div class="section-head response-head"><div><b>Response</b><small id="response-summary">Send a request to view its response.</small></div><div class="response-meta"><span id="status-code">—</span><span id="response-time">—</span><span id="response-size">—</span></div></div>
+<div class="tabs response-tabs"><button class="tab active" data-response-tab="pretty">Pretty</button><button class="tab" data-response-tab="raw">Raw</button><button class="tab" data-response-tab="response-headers">Headers</button></div>
+<div id="response-pretty" class="response-view active"><pre id="pretty-output">Response content will appear here.</pre></div>
+<div id="response-raw" class="response-view"><pre id="raw-output"></pre></div>
+<div id="response-headers" class="response-view"><pre id="response-headers-output"></pre></div>
+<div class="response-actions"><button id="copy-response" class="secondary">Copy response</button></div>
+</div>
+<aside class="panel history-card"><div class="section-head"><div><b>Request history</b><small>Stored in this browser only.</small></div><button id="clear-history" class="small-btn">Clear</button></div><div id="history-list" class="history-list"><p class="empty">No requests saved yet.</p></div></aside>
+</section>
+<div class="cors-note"><b>Browser security note:</b> Some servers block cross-origin browser requests using CORS. MicroKit does not bypass CORS and does not use a proxy. If a request fails, try an API that explicitly permits browser access or use a desktop API client.</div>
+<section class="seo-content" aria-labelledby="about-tool"><h2 id="about-tool">About API Tester</h2><p>A Postman-style browser API client for building HTTP requests and inspecting responses. Free, private, runs in your browser.</p><h3>How to use this tool</h3><ol><li>Enter URL and method.</li><li>Configure parameters, headers, authorization and body.</li><li>Send the request and inspect the response.</li></ol><h3>Key features</h3><ul><li>HTTP request builder</li><li>Query parameters and headers</li><li>Bearer, Basic and API-key authorization</li><li>JSON, raw text and URL-encoded bodies</li><li>Response status, time, size and headers</li></ul><p class="seo-privacy">This tool is designed to process content locally in your browser.</p><p>Explore more free browser utilities at <a href="https://microkit.site/">MicroKit</a>.</p></section>
+<!-- mk-seo-fix --><style>.mk-extra{max-width:900px;margin:32px auto;padding:0 16px;font:15px/1.6 system-ui,sans-serif;color:inherit}.mk-extra h2{font-size:1.15rem;margin:24px 0 8px}.mk-extra a{color:inherit;text-decoration:underline}.mk-extra ul{padding-left:1.2em}.mk-extra dt{font-weight:600;margin-top:10px}.mk-extra dd{margin:2px 0 0}</style><aside class="mk-extra"><h2>Frequently asked questions</h2><dl><dt>Is API Tester free?</dt><dd>Yes. API Tester is free to use on MicroKit, and no account is needed.</dd><dt>Is my data uploaded when I use API Tester?</dt><dd>No. API Tester runs in your browser, so what you enter or select stays on your device.</dd><dt>Which formats does API Tester support?</dt><dd>Input: HTTP REQUESTS, JSON, TEXT, URL-ENCODED FORM. Output: HTTP RESPONSE, CURL COMMAND.</dd><dt>How do I use API Tester?</dt><dd>1. Enter URL and method. 2. Configure parameters, headers, authorization and body. 3. Send the request and inspect the response.</dd></dl><h2>Related tools</h2><ul><li><a href="/tools/json-formatter-validator/">JSON Formatter &amp; Validator</a>: Validate, pretty-print, or minify JSON data</li><li><a href="/tools/base64-encoder-decoder/">Base64 Encoder &amp; Decoder</a>: Encode text to Base64 or decode Base64 into text</li><li><a href="/tools/url-parser/">URL Parser</a>: Break a URL into protocol, host, path, query, and hash</li><li><a href="/tools/box-shadow-generator/">Box Shadow Generator</a>: Design CSS box shadows and copy the generated declaration</li><li><a href="/tools/color-code-converter/">Color Code Converter</a>: Convert colors between HEX, RGB, HSL, and HSV formats</li><li><a href="/tools/css-beautifier/">CSS Beautifier</a>: Format CSS rules and declarations for readability</li></ul><p>More <a href="/tools/#developer">Developer tools</a> | <a href="/tools/">All free tools</a></p></aside><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is API Tester free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. API Tester is free to use on MicroKit, and no account is needed."}}, {"@type": "Question", "name": "Is my data uploaded when I use API Tester?", "acceptedAnswer": {"@type": "Answer", "text": "No. API Tester runs in your browser, so what you enter or select stays on your device."}}, {"@type": "Question", "name": "Which formats does API Tester support?", "acceptedAnswer": {"@type": "Answer", "text": "Input: HTTP REQUESTS, JSON, TEXT, URL-ENCODED FORM. Output: HTTP RESPONSE, CURL COMMAND."}}, {"@type": "Question", "name": "How do I use API Tester?", "acceptedAnswer": {"@type": "Answer", "text": "1. Enter URL and method. 2. Configure parameters, headers, authorization and body. 3. Send the request and inspect the response."}}]}</script>
+</main><script src="script.js"></script></body></html>

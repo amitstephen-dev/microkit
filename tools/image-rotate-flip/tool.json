@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "image-rotate-flip",
+  "name": "Image Rotate & Flip",
+  "shortDescription": "Rotate, straighten and mirror images in your browser.",
+  "description": "Rotate images in 90-degree steps or fine-tune the angle, flip horizontally or vertically, preview the result and download. All image transformations run locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "↻",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/image-rotate-flip/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "rotate",
+    "rotation",
+    "flip",
+    "mirror",
+    "turn",
+    "straighten",
+    "orientation"
+  ],
+  "badges": [],
+  "features": [
+    "Rotate left or right in 90-degree steps",
+    "Fine rotation from -180° to +180°",
+    "Flip horizontally or vertically",
+    "Reset all adjustments",
+    "Live preview with updated output dimensions",
+    "Export as PNG, JPG or WebP",
+    "Browser-local processing with no file upload"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ],
+    "output": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image Rotate & Flip | Free Image Tool | MicroKit",
+    "description": "Rotate, straighten and mirror images in your browser Free image utility with simple controls and quick results.",
+    "canonical": "https://microkit.site/tools/image-rotate-flip/",
+    "keywords": "image rotate & flip, image, rotate, rotation, flip, mirror, turn, straighten, orientation"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Choose a PNG, JPG or WebP image.",
+      "Rotate left or right, or adjust the fine rotation slider.",
+      "Flip horizontally or vertically if needed.",
+      "Use Reset to restore the original orientation.",
+      "Choose an export format and download the edited image."
+    ]
+  },
+  "relatedTools": [
+    "image-resizer",
+    "image-format-converter",
+    "image-watermark"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="description" content="Resize images to exact dimensions and visually crop them in your browser. Free, private, runs in your browser."><meta name="robots" content="index,follow,max-image-preview:large"><meta name="keywords" content="image resizer, image, resize, resizer, dimensions, width, height, pixels, scale, photo"><link rel="canonical" href="https://microkit.site/tools/image-resizer/"><meta property="og:type" content="website"><meta property="og:site_name" content="MicroKit"><meta property="og:title" content="Image Resizer | Free Image Tool | MicroKit"><meta property="og:description" content="Resize images to exact dimensions and visually crop them in your browser. Free, private, runs in your browser."><meta property="og:url" content="https://microkit.site/tools/image-resizer/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Image Resizer","url":"https://microkit.site/tools/image-resizer/","applicationCategory":"ImageApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"Resize images to exact dimensions and visually crop them in your browser. Free, private, runs in your browser.","publisher":{"@type":"Organization","name":"MicroKit","url":"https://microkit.site"}}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image Resizer | Free Image Tool | MicroKit</title>
+  <link rel="stylesheet" href="style.css">
+<meta property="og:image" content="https://microkit.site/tools/image-resizer/thumbnail.webp">
+<meta name="twitter:image" content="https://microkit.site/tools/image-resizer/thumbnail.webp">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<main class="resizer">
+  <header class="intro">
+    <div class="mini-icon">↗</div>
+    <div><h1>Resize your image</h1><p>Set exact dimensions or choose a ready-made size. Your image stays in this browser.</p></div>
+  </header>
+
+  <label class="dropzone" id="dropzone">
+    <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp">
+    <span class="upload-symbol">↑</span>
+    <strong>Drop an image here or <em>browse files</em></strong>
+    <small>JPG, PNG or WebP · Up to 25 MB · Maximum 40 megapixels</small>
+  </label>
+
+  <section id="editor" class="editor hidden">
+    <div class="file-row">
+      <div class="file-type">IMG</div>
+      <div class="file-info"><strong id="file-name">image.jpg</strong><span id="file-details">—</span></div>
+      <button id="remove-file" class="remove-button" type="button" aria-label="Remove image">×</button>
+    </div>
+
+    <div class="preview-wrap"><img id="preview" alt="Selected image preview"></div>
+
+    <section class="crop-tools">
+      <div class="crop-tools-head">
+        <div><strong>Need to crop too?</strong><p>Open the visual cropper and drag over the part you want to keep.</p></div>
+        <button id="toggle-crop" class="crop-toggle" type="button" aria-expanded="false">✂ Crop image</button>
+      </div>
+      <div id="crop-panel" class="crop-panel hidden">
+        <div class="crop-instructions">Drag on the image to draw a crop area. The selected area will be resized to your output dimensions.</div>
+        <div class="crop-canvas-wrap"><canvas id="crop-canvas" aria-label="Image crop selection area"></canvas></div>
+        <div class="crop-actions">
+          <span id="crop-status">No crop selected — the full image will be used.</span>
+          <button id="clear-crop" type="button" disabled>Clear crop</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="settings">
+      <div class="section-title">Choose new dimensions</div>
+      <div class="dimension-grid">
+        <label>Width <span>px</span><input id="width" type="number" min="1" max="12000" inputmode="numeric"></label>
+        <button id="aspect-lock" class="lock-button locked" type="button" aria-pressed="true" title="Keep aspect ratio">🔒 <span>Aspect ratio locked</span></button>
+        <label>Height <span>px</span><input id="height" type="number" min="1" max="12000" inputmode="numeric"></label>
+      </div>
+      <div class="presets">
+        <span class="preset-label">Quick sizes</span>
+        <div class="preset-buttons">
+          <button type="button" data-preset="original">Original</button>
+          <button type="button" data-width="1920" data-height="1080">1920 × 1080</button>
+          <button type="button" data-width="1280" data-height="720">1280 × 720</button>
+          <button type="button" data-width="1080" data-height="1080">1080 × 1080</button>
+          <button type="button" data-width="800" data-height="800">800 × 800</button>
+        </div>
+      </div>
+      <div class="format-row">
+        <label for="format">Output format</label>
+        <select id="format">
+          <option value="image/png">PNG (lossless)</option>
+          <option value="image/webp">WebP</option>
+          <option value="image/jpeg">JPG (white background)</option>
+        </select>
+      </div>
+      <div id="quality-wrap" class="quality-wrap hidden">
+        <div class="setting-heading"><label for="quality">Output quality</label><strong id="quality-value">85%</strong></div>
+        <input id="quality" type="range" min="40" max="100" value="85" step="5">
+      </div>
+      <p class="size-hint" id="size-hint">Enter dimensions up to 12,000 px per side. The aspect ratio is preserved by default.</p>
+      <button id="resize-button" class="primary-button" type="button">Resize image <span>→</span></button>
+    </section>
+  </section>
+
+  <section id="result" class="result hidden" aria-live="polite">
+    <div class="result-title"><span>✓</span><strong>Resize complete</strong></div>
+    <div class="result-summary">
+      <div><small>Original dimensions</small><strong id="original-dimensions">—</strong></div>
+      <div class="arrow">→</div>
+      <div><small>New dimensions</small><strong id="new-dimensions">—</strong></div>
+      <div class="file-size"><small>Output size</small><strong id="output-size">—</strong></div>
+    </div>
+    <div class="live-preview">
+      <div class="preview-card"><div class="preview-label">Original</div><img id="before-preview" alt="Original image"></div>
+      <div class="preview-card"><div class="preview-label">Resized</div><img id="after-preview" alt="Resized image"></div>
+    </div>
+    <button id="download-button" class="primary-button" type="button">Download resized image <span>↓</span></button>
+    <button id="resize-another" class="secondary-button" type="button">Resize another image</button>
+  </section>
+
+  <div id="error" class="error hidden" role="alert"></div>
+  <div class="privacy-note"><span>◈</span> Image resizing happens locally in your browser. Your file is not uploaded.</div>
+<section class="seo-content" aria-labelledby="about-tool"><h2 id="about-tool">About Image Resizer</h2><p>Resize images to exact dimensions and visually crop them in your browser. Free, private, runs in your browser.</p><h3>How to use this tool</h3><ol><li>Choose a JPG, PNG or WebP image.</li><li>Optionally open Crop image and drag over the part you want to keep.</li><li>Enter the output width and height, or choose a quick size.</li><li>Keep the aspect ratio locked for proportional resizing, or unlock it for custom dimensions.</li><li>Choose PNG, WebP or JPG, then resize, preview and download.</li></ol><h3>Key features</h3><ul><li>Set exact output width and height in pixels</li><li>Keep the original aspect ratio locked or resize freely</li><li>Visually crop an area by dragging over the image</li><li>Use quick presets for common screen and square image sizes</li><li>Export as PNG, JPG or WebP</li></ul><p class="seo-privacy">This tool is designed to process content locally in your browser.</p><p>Explore more free browser utilities at <a href="https://microkit.site/">MicroKit</a>.</p></section>
+<!-- mk-seo-fix --><style>.mk-extra{max-width:900px;margin:32px auto;padding:0 16px;font:15px/1.6 system-ui,sans-serif;color:inherit}.mk-extra h2{font-size:1.15rem;margin:24px 0 8px}.mk-extra a{color:inherit;text-decoration:underline}.mk-extra ul{padding-left:1.2em}.mk-extra dt{font-weight:600;margin-top:10px}.mk-extra dd{margin:2px 0 0}</style><aside class="mk-extra"><h2>Frequently asked questions</h2><dl><dt>Is Image Resizer free?</dt><dd>Yes. Image Resizer is free to use on MicroKit, and no account is needed.</dd><dt>Is my data uploaded when I use Image Resizer?</dt><dd>No. Image Resizer runs in your browser, so what you enter or select stays on your device.</dd><dt>Which formats does Image Resizer support?</dt><dd>Input: JPG, PNG, WebP. Output: PNG, JPG, WebP.</dd><dt>What is the maximum file size for Image Resizer?</dt><dd>Files up to 25 MB are supported.</dd><dt>How do I use Image Resizer?</dt><dd>1. Choose a JPG, PNG or WebP image. 2. Optionally open Crop image and drag over the part you want to keep. 3. Enter the output width and height, or choose a quick size. 4. Keep the aspect ratio locked for proportional resizing, or unlock it for custom dimensions. 5. Choose PNG, WebP or JPG, then resize, preview and download.</dd><dt>Does Image Resizer work offline?</dt><dd>It can. Once MicroKit has loaded in your browser, this tool can work without a connection.</dd></dl><h2>Related tools</h2><ul><li><a href="/tools/image-compressor/">Image Compressor</a>: Reduce image file size without uploading it.</li><li><a href="/tools/image-background-remover/">Image Background Remover</a>: Remove a flat-color background</li><li><a href="/tools/image-collage-maker/">Image Collage Maker</a>: Build a photo collage</li><li><a href="/tools/image-color-picker/">Image Color Picker</a>: Sample colors from an image</li><li><a href="/tools/image-filters-effects/">Image Filters &amp; Effects</a>: Tune the look of your photo</li><li><a href="/tools/image-format-converter/">Image Format Converter</a>: Convert PNG, JPG and WebP images in your browser.</li></ul><p>More <a href="/tools/#image">Image tools</a> | <a href="/tools/">All free tools</a></p></aside><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Image Resizer free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Image Resizer is free to use on MicroKit, and no account is needed."}}, {"@type": "Question", "name": "Is my data uploaded when I use Image Resizer?", "acceptedAnswer": {"@type": "Answer", "text": "No. Image Resizer runs in your browser, so what you enter or select stays on your device."}}, {"@type": "Question", "name": "Which formats does Image Resizer support?", "acceptedAnswer": {"@type": "Answer", "text": "Input: JPG, PNG, WebP. Output: PNG, JPG, WebP."}}, {"@type": "Question", "name": "What is the maximum file size for Image Resizer?", "acceptedAnswer": {"@type": "Answer", "text": "Files up to 25 MB are supported."}}, {"@type": "Question", "name": "How do I use Image Resizer?", "acceptedAnswer": {"@type": "Answer", "text": "1. Choose a JPG, PNG or WebP image. 2. Optionally open Crop image and drag over the part you want to keep. 3. Enter the output width and height, or choose a quick size. 4. Keep the aspect ratio locked for proportional resizing, or unlock it for custom dimensions. 5. Choose PNG, WebP or JPG, then resize, preview and download."}}, {"@type": "Question", "name": "Does Image Resizer work offline?", "acceptedAnswer": {"@type": "Answer", "text": "It can. Once MicroKit has loaded in your browser, this tool can work without a connection."}}]}</script>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

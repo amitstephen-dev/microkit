@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "jpg-to-pdf",
+  "name": "JPG to PDF",
+  "shortDescription": "Combine images into a paginated PDF",
+  "description": "Combine images into a paginated PDF. All supported processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "pdf",
+    "name": "PDF"
+  },
+  "icon": "▤",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/jpg-to-pdf/",
+  "entry": "index.html",
+  "tags": [
+    "pdf",
+    "document",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Combine images into a paginated PDF",
+    "Page preview where supported",
+    "Local export",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "application/pdf",
+      "image/jpeg",
+      "image/png"
+    ],
+    "output": [
+      "application/pdf"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 50
+  },
+  "seo": {
+    "title": "JPG to PDF | Free PDF Tool | MicroKit",
+    "description": "Combine images into a paginated PDF Free pdf utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/jpg-to-pdf/",
+    "keywords": "jpg to pdf, pdf, document, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Select your files.",
+      "Adjust settings.",
+      "Process and download the result."
+    ]
+  },
+  "relatedTools": [
+    "pdf-merger",
+    "pdf-splitter",
+    "pdf-page-organizer"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

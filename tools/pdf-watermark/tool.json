@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "pdf-watermark",
+  "name": "PDF Watermark",
+  "shortDescription": "Add text watermark to selected pages",
+  "description": "Add text watermark to selected pages. All supported processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "pdf",
+    "name": "PDF"
+  },
+  "icon": "▤",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/pdf-watermark/",
+  "entry": "index.html",
+  "tags": [
+    "pdf",
+    "document",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Add text watermark to selected pages",
+    "Page preview where supported",
+    "Local export",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "application/pdf"
+    ],
+    "output": [
+      "application/pdf"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 50
+  },
+  "seo": {
+    "title": "PDF Watermark | Free PDF Tool | MicroKit",
+    "description": "Add text watermark to selected pages Free pdf utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/pdf-watermark/",
+    "keywords": "pdf watermark, pdf, document, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Select your files.",
+      "Adjust settings.",
+      "Process and download the result."
+    ]
+  },
+  "relatedTools": [
+    "pdf-merger",
+    "pdf-splitter",
+    "pdf-page-organizer"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "line-break-remover",
+  "name": "Line Break Remover",
+  "shortDescription": "Join lines together with spaces or a custom separator",
+  "description": "Join lines together with spaces or a custom separator. All processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "text",
+    "name": "Text",
+    "icon": "T",
+    "order": 3
+  },
+  "icon": "↵",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/line-break-remover/",
+  "entry": "index.html",
+  "tags": [
+    "text",
+    "writing",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Join lines together with spaces or a custom separator",
+    "Copyable output",
+    "Local processing",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text/plain"
+    ],
+    "output": [
+      "text/plain"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Line Break Remover | Free Text Tool | MicroKit",
+    "description": "Join lines together with spaces or a custom separator Free text utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/line-break-remover/",
+    "keywords": "line break remover, text, writing, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter or paste text.",
+      "Adjust settings if available.",
+      "Process and copy the result."
+    ]
+  },
+  "relatedTools": [
+    "line-break-remover"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

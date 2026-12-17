@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "add-line-numbers",
+  "name": "Add Line Numbers",
+  "shortDescription": "Add sequential line numbers with customizable formatting",
+  "description": "Add sequential line numbers with customizable formatting. All processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "text",
+    "name": "Text",
+    "icon": "T",
+    "order": 3
+  },
+  "icon": "№",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/add-line-numbers/",
+  "entry": "index.html",
+  "tags": [
+    "text",
+    "writing",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Add sequential line numbers with customizable formatting",
+    "Copyable output",
+    "Local processing",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text/plain"
+    ],
+    "output": [
+      "text/plain"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Add Line Numbers | Free Text Tool | MicroKit",
+    "description": "Add sequential line numbers with customizable formatting Free text utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/add-line-numbers/",
+    "keywords": "add line numbers, text, writing, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter or paste text.",
+      "Adjust settings if available.",
+      "Process and copy the result."
+    ]
+  },
+  "relatedTools": [
+    "add-line-numbers"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

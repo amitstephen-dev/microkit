@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "word-document-editor",
+  "name": "Word Document Editor",
+  "shortDescription": "Create, format and export Word documents directly in your browser.",
+  "description": "A lightweight document editor with rich-text formatting, headings, lists, alignment, font controls, word count and DOCX/HTML export. Document content stays local in the browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "documents",
+    "name": "Documents",
+    "icon": "▧",
+    "order": 7
+  },
+  "icon": "W",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/word-document-editor/",
+  "entry": "index.html",
+  "tags": [
+    "word",
+    "docx",
+    "document editor",
+    "writing",
+    "documents"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Rich-text editing",
+    "Headings, bold, italic and underline",
+    "Bulleted and numbered lists",
+    "Font and alignment controls",
+    "A4 and US Letter page sizes",
+    "Word and character count",
+    "DOCX and HTML export"
+  ],
+  "supportedFormats": {
+    "input": [
+      "Rich-text content"
+    ],
+    "output": [
+      "DOCX",
+      "HTML"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "externalApi": false,
+    "offlineCapable": true,
+    "dependency": "Local docx browser library"
+  },
+  "privacy": {
+    "documentProcessing": "In-browser only",
+    "serverUpload": false,
+    "thirdPartyConversion": false
+  },
+  "seo": {
+    "title": "Word Document Editor | Free Documents Tool | MicroKit",
+    "description": "Create, format and export Word documents directly in your browser Free documents utility with simple controls and quick results.",
+    "canonical": "https://microkit.site/tools/word-document-editor/",
+    "keywords": "word document editor, documents, word, docx, document editor, writing"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Write or paste document content.",
+      "Format text using the toolbar.",
+      "Download as DOCX or HTML."
+    ]
+  },
+  "relatedTools": [
+    "pdf-merger",
+    "pdf-compressor",
+    "markdown-to-html"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

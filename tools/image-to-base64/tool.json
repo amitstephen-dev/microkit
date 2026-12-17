@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "image-to-base64",
+  "name": "Image to Base64 Converter",
+  "shortDescription": "Encode or decode image data",
+  "description": "Encode or decode image data. All image processing is performed locally in your browser.",
+  "version": "1.2.0",
+  "status": "published",
+  "category": {
+    "id": "image",
+    "name": "Image"
+  },
+  "icon": "{ }",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/image-to-base64/",
+  "entry": "index.html",
+  "tags": [
+    "image",
+    "photo",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Encode or decode image data",
+    "Live preview",
+    "Local export",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "output": [
+      "text/plain",
+      "image/png"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": 25
+  },
+  "seo": {
+    "title": "Image to Base64 Converter | Free Image Tool | MicroKit",
+    "description": "Encode or decode image data Free image utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/image-to-base64/",
+    "keywords": "image to base64 converter, image, photo, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Select image file(s).",
+      "Adjust the tool settings.",
+      "Apply changes and download the result."
+    ]
+  },
+  "relatedTools": [
+    "image-resizer",
+    "image-format-converter",
+    "image-watermark"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

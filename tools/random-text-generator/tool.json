@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "random-text-generator",
+  "name": "Random Text Generator",
+  "shortDescription": "Create random words and sentences for testing and mockups",
+  "description": "Create random words and sentences for testing and mockups. All processing is performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "text",
+    "name": "Text",
+    "icon": "T",
+    "order": 3
+  },
+  "icon": "✳",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/random-text-generator/",
+  "entry": "index.html",
+  "tags": [
+    "text",
+    "writing",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Create random words and sentences for testing and mockups",
+    "Copyable output",
+    "Local processing",
+    "No external processing API"
+  ],
+  "supportedFormats": {
+    "input": [
+      "text/plain"
+    ],
+    "output": [
+      "text/plain"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": true,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Random Text Generator | Free Text Tool | MicroKit",
+    "description": "Create random words and sentences for testing and mockups Free text utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/random-text-generator/",
+    "keywords": "random text generator, text, writing, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter or paste text.",
+      "Adjust settings if available.",
+      "Process and copy the result."
+    ]
+  },
+  "relatedTools": [
+    "random-text-generator"
+  ],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

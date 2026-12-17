@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="description" content="Convert PNG, JPG and WebP images in your browser. Free, private, runs in your browser."><meta name="robots" content="index,follow,max-image-preview:large"><meta name="keywords" content="image format converter, image, format, convert, converter, png, jpg, jpeg, webp, image format"><link rel="canonical" href="https://microkit.site/tools/image-format-converter/"><meta property="og:type" content="website"><meta property="og:site_name" content="MicroKit"><meta property="og:title" content="Image Format Converter | Free Image Tool | MicroKit"><meta property="og:description" content="Convert PNG, JPG and WebP images in your browser. Free, private, runs in your browser."><meta property="og:url" content="https://microkit.site/tools/image-format-converter/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Image Format Converter","url":"https://microkit.site/tools/image-format-converter/","applicationCategory":"ImageApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"Convert PNG, JPG and WebP images in your browser. Free, private, runs in your browser.","publisher":{"@type":"Organization","name":"MicroKit","url":"https://microkit.site"}}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image Format Converter | Free Image Tool | MicroKit</title>
+<link rel="stylesheet" href="style.css">
+<meta property="og:image" content="https://microkit.site/tools/image-format-converter/thumbnail.webp">
+<meta name="twitter:image" content="https://microkit.site/tools/image-format-converter/thumbnail.webp">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<main class="converter">
+  <header class="intro">
+    <div class="app-icon">⇄</div>
+    <div><h1>Convert image format</h1><p>Switch between PNG, JPG and WebP. Your image stays on this device.</p></div>
+  </header>
+
+  <label class="dropzone" id="dropzone">
+    <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp">
+    <span class="upload-icon">↑</span>
+    <strong>Drop an image here or <em>browse files</em></strong>
+    <small>PNG, JPG or WebP · Up to 25 MB · Maximum 40 megapixels</small>
+  </label>
+
+  <section id="workspace" class="workspace hidden">
+    <div class="source-row">
+      <div class="file-mark">IMG</div>
+      <div class="file-meta"><strong id="file-name">image.png</strong><span id="file-info">—</span></div>
+      <button id="remove-file" class="icon-button" type="button" aria-label="Remove image">×</button>
+    </div>
+
+    <div class="settings-card">
+      <div class="card-heading">Choose output format</div>
+      <div class="format-options" role="group" aria-label="Output format">
+        <button type="button" class="format-option selected" data-format="image/webp">
+          <b>WEBP</b><strong>WebP</strong><small>Small files, modern web</small>
+        </button>
+        <button type="button" class="format-option" data-format="image/jpeg">
+          <b>JPG</b><strong>JPG</strong><small>Photos and broad support</small>
+        </button>
+        <button type="button" class="format-option" data-format="image/png">
+          <b>PNG</b><strong>PNG</strong><small>Lossless, transparency</small>
+        </button>
+      </div>
+      <div id="transparency-note" class="notice hidden">This image may contain transparent areas. JPG does not support transparency, so those areas will use a white background.</div>
+      <div id="quality-panel" class="quality-panel">
+        <div class="quality-head"><label for="quality">Output quality</label><strong id="quality-value">85%</strong></div>
+        <input id="quality" type="range" min="10" max="100" step="5" value="85">
+        <p>Higher quality usually means a larger file. PNG conversion is lossless and does not use this setting.</p>
+      </div>
+      <button id="convert-button" class="primary-button" type="button">Convert image <span>→</span></button>
+    </div>
+  </section>
+
+  <section id="result" class="result hidden" aria-live="polite">
+    <div class="result-title"><span>✓</span><strong>Conversion complete</strong></div>
+    <div class="comparison">
+      <div class="preview-card"><div class="preview-head"><strong>Original</strong><span id="original-format">PNG</span></div><img id="before-preview" alt="Original image preview"></div>
+      <div class="preview-card"><div class="preview-head"><strong>Converted</strong><span id="converted-format">WEBP</span></div><img id="after-preview" alt="Converted image preview"></div>
+    </div>
+    <div class="result-stats">
+      <div><small>Original size</small><strong id="original-size">—</strong></div>
+      <div><small>Converted size</small><strong id="converted-size">—</strong></div>
+      <div><small>Size change</small><strong id="size-change">—</strong></div>
+    </div>
+    <p id="result-note" class="result-note"></p>
+    <button id="download-button" class="primary-button" type="button">Download converted image <span>↓</span></button>
+    <button id="convert-another" class="secondary-button" type="button">Convert another image</button>
+  </section>
+
+  <div id="error" class="error hidden" role="alert"></div>
+  <div class="privacy-note"><span>◈</span> Conversion happens locally in your browser. Your image is not uploaded.</div>
+<section class="seo-content" aria-labelledby="about-tool"><h2 id="about-tool">About Image Format Converter</h2><p>Convert PNG, JPG and WebP images in your browser. Free, private, runs in your browser.</p><h3>How to use this tool</h3><ol><li>Choose a PNG, JPG or WebP image.</li><li>Select the format you want to convert to.</li><li>Adjust quality for JPG or WebP. PNG export is lossless.</li><li>Convert, compare the preview and file size, then download.</li></ol><h3>Key features</h3><ul><li>Convert between PNG, JPG and WebP</li><li>Adjust quality for JPG and WebP output</li><li>Keep PNG output lossless</li><li>Explains that JPG uses a white background for transparent areas</li><li>Preview original and converted images side by side</li></ul><p class="seo-privacy">This tool is designed to process content locally in your browser.</p><p>Explore more free browser utilities at <a href="https://microkit.site/">MicroKit</a>.</p></section>
+<!-- mk-seo-fix --><style>.mk-extra{max-width:900px;margin:32px auto;padding:0 16px;font:15px/1.6 system-ui,sans-serif;color:inherit}.mk-extra h2{font-size:1.15rem;margin:24px 0 8px}.mk-extra a{color:inherit;text-decoration:underline}.mk-extra ul{padding-left:1.2em}.mk-extra dt{font-weight:600;margin-top:10px}.mk-extra dd{margin:2px 0 0}</style><aside class="mk-extra"><h2>Frequently asked questions</h2><dl><dt>Is Image Format Converter free?</dt><dd>Yes. Image Format Converter is free to use on MicroKit, and no account is needed.</dd><dt>Is my data uploaded when I use Image Format Converter?</dt><dd>No. Image Format Converter runs in your browser, so what you enter or select stays on your device.</dd><dt>Which formats does Image Format Converter support?</dt><dd>Input: PNG, JPG, WebP. Output: PNG, JPG, WebP.</dd><dt>What is the maximum file size for Image Format Converter?</dt><dd>Files up to 25 MB are supported.</dd><dt>How do I use Image Format Converter?</dt><dd>1. Choose a PNG, JPG or WebP image. 2. Select the format you want to convert to. 3. Adjust quality for JPG or WebP. PNG export is lossless. 4. Convert, compare the preview and file size, then download.</dd><dt>Does Image Format Converter work offline?</dt><dd>It can. Once MicroKit has loaded in your browser, this tool can work without a connection.</dd></dl><h2>Related tools</h2><ul><li><a href="/tools/image-compressor/">Image Compressor</a>: Reduce image file size without uploading it.</li><li><a href="/tools/image-resizer/">Image Resizer</a>: Resize images to exact dimensions and visually crop them in your browser.</li><li><a href="/tools/image-background-remover/">Image Background Remover</a>: Remove a flat-color background</li><li><a href="/tools/image-collage-maker/">Image Collage Maker</a>: Build a photo collage</li><li><a href="/tools/image-color-picker/">Image Color Picker</a>: Sample colors from an image</li><li><a href="/tools/image-filters-effects/">Image Filters &amp; Effects</a>: Tune the look of your photo</li></ul><p>More <a href="/tools/#image">Image tools</a> | <a href="/tools/">All free tools</a></p></aside><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Image Format Converter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Image Format Converter is free to use on MicroKit, and no account is needed."}}, {"@type": "Question", "name": "Is my data uploaded when I use Image Format Converter?", "acceptedAnswer": {"@type": "Answer", "text": "No. Image Format Converter runs in your browser, so what you enter or select stays on your device."}}, {"@type": "Question", "name": "Which formats does Image Format Converter support?", "acceptedAnswer": {"@type": "Answer", "text": "Input: PNG, JPG, WebP. Output: PNG, JPG, WebP."}}, {"@type": "Question", "name": "What is the maximum file size for Image Format Converter?", "acceptedAnswer": {"@type": "Answer", "text": "Files up to 25 MB are supported."}}, {"@type": "Question", "name": "How do I use Image Format Converter?", "acceptedAnswer": {"@type": "Answer", "text": "1. Choose a PNG, JPG or WebP image. 2. Select the format you want to convert to. 3. Adjust quality for JPG or WebP. PNG export is lossless. 4. Convert, compare the preview and file size, then download."}}, {"@type": "Question", "name": "Does Image Format Converter work offline?", "acceptedAnswer": {"@type": "Answer", "text": "It can. Once MicroKit has loaded in your browser, this tool can work without a connection."}}]}</script>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

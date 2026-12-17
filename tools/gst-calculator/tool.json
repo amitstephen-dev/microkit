@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "gst-calculator",
+  "name": "GST Calculator",
+  "shortDescription": "Add GST to a price or extract GST from an inclusive amount",
+  "description": "Add GST to a price or extract GST from an inclusive amount. Calculations are performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "calculators",
+    "name": "Calculators",
+    "icon": "∑",
+    "order": 4
+  },
+  "icon": "GST",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/gst-calculator/",
+  "entry": "index.html",
+  "tags": [
+    "calculator",
+    "math",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Add GST to a price or extract GST from an inclusive amount",
+    "Instant recalculation",
+    "Responsive layout",
+    "Local processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "numeric values"
+    ],
+    "output": [
+      "calculation results"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "GST Calculator | Free Calculators Tool | MicroKit",
+    "description": "Add GST to a price or extract GST from an inclusive amount Free calculators utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/gst-calculator/",
+    "keywords": "gst calculator, calculators, calculator, math, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter values.",
+      "Calculate.",
+      "Review the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

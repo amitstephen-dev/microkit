@@ -1,0 +1,30 @@
+# Operating system / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local development and generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+coverage/
+*.log
+*.tmp
+*.bak
+
+# Local dependencies downloaded by optional setup scripts
+/vendor/
+/node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/

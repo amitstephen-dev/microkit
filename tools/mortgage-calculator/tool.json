@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "mortgage-calculator",
+  "name": "Mortgage Calculator",
+  "shortDescription": "Estimate mortgage payments including optional taxes and insurance",
+  "description": "Estimate mortgage payments including optional taxes and insurance. Calculations are performed locally in your browser.",
+  "version": "1.0.0",
+  "status": "published",
+  "category": {
+    "id": "calculators",
+    "name": "Calculators",
+    "icon": "∑",
+    "order": 4
+  },
+  "icon": "⌂",
+  "thumbnail": "thumbnail.webp",
+  "route": "/tools/mortgage-calculator/",
+  "entry": "index.html",
+  "tags": [
+    "calculator",
+    "math",
+    "browser tool"
+  ],
+  "badges": [
+    "Client-side"
+  ],
+  "features": [
+    "Estimate mortgage payments including optional taxes and insurance",
+    "Instant recalculation",
+    "Responsive layout",
+    "Local processing"
+  ],
+  "supportedFormats": {
+    "input": [
+      "numeric values"
+    ],
+    "output": [
+      "calculation results"
+    ]
+  },
+  "processing": {
+    "type": "client-side",
+    "fileUpload": false,
+    "offlineCapable": true,
+    "externalApi": false,
+    "localPreview": false,
+    "maxFileSizeMB": null
+  },
+  "seo": {
+    "title": "Mortgage Calculator | Free Calculators Tool | MicroKit",
+    "description": "Estimate mortgage payments including optional taxes and insurance Free calculators utility with simple controls and quick results. Runs in your browser.",
+    "canonical": "https://microkit.site/tools/mortgage-calculator/",
+    "keywords": "mortgage calculator, calculators, calculator, math, browser tool"
+  },
+  "guide": {
+    "file": "guide.md",
+    "steps": [
+      "Enter values.",
+      "Calculate.",
+      "Review the result."
+    ]
+  },
+  "relatedTools": [],
+  "createdAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}
